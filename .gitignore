@@ -1,0 +1,25 @@
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+.codex/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Downloaded papers: check redistribution rights before sharing
+/data/papers/**/*.pdf
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
