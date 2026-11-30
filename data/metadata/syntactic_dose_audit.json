@@ -1,0 +1,2140 @@
+{
+  "generated_at": "2026-11-30T13:11:53.495876+00:00",
+  "parser": {
+    "stanza_version": "1.15.1",
+    "processors": {
+      "tokenize": "ewt",
+      "mwt": "ewt",
+      "pos": "ewt_nocharlm",
+      "lemma": "ewt_nocharlm",
+      "depparse": "ewt_nocharlm"
+    },
+    "resolved_model_paths": {
+      "tokenize": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources\\en\\tokenize\\ewt_nocharlm.pt",
+      "mwt": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources\\en\\mwt\\ewt.pt",
+      "pos": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources\\en\\pos\\ewt_nocharlm.pt",
+      "lemma": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources\\en\\lemma\\ewt_nocharlm.pt",
+      "depparse": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources\\en\\depparse\\ewt_nocharlm.pt"
+    },
+    "device": "cpu",
+    "resources_dir": "D:\\NJUST\\SyntexReview\\transformation\\sentence_splitter\\resources",
+    "resources_sha256": "86e3410a5279fd8fa123c00c3bb967d8b0d5f3276f8578b7c59cba27f67dd351",
+    "weights": {
+      "en\\depparse\\ewt_nocharlm.pt": "c30e330648c2ca340e0deb81324553df404b766ac49a1c4531d7572ac2a8d6c3",
+      "en\\lemma\\ewt_nocharlm.pt": "883ae9d88d190fd24ee3dc7e8c0b69e34dace68915cba95b8b1e0b252b45e3bc",
+      "en\\mwt\\ewt.pt": "731c21049ba6e5a1a4c3788ad029001c2a1dfa871dad61b7b3698a3b06a3d376",
+      "en\\pos\\ewt_nocharlm.pt": "2637eaac91a5b0814717f8ebe9b0f70d16349e637299623945ed21ddd77b02a2",
+      "en\\pretrain\\conll17.pt": "edde4c195f91ba45aab3f3a6254202011f284559da8a5ead5e62ce522f819c5e",
+      "en\\tokenize\\ewt_nocharlm.pt": "6ae118af27faac116dcd351b79b2a106d5ccfb56b59c835346347a328192981c"
+    },
+    "initialization_seconds": 7.4996392000466585
+  },
+  "elapsed_seconds": 796.7230103999609,
+  "unique_paragraphs_parsed": 1630,
+  "stanza_parse_seconds": 779.1077327996027,
+  "metric_definitions": {
+    "scope.full_document": "all applicable narrative paragraphs extracted by markdown_source.paragraphs from the full Markdown file",
+    "scope.modified_paragraphs_only": "O paragraphs whose exact text is absent from S, vs S paragraphs whose exact text is absent from O (set difference on paragraph text)",
+    "mean_sentence_words": "mean over Stanza sentences of non-PUNCT/SYM word count (nlp.syntax word_count)",
+    "mean_clauses_per_sentence": "mean of nlp.syntax clause_count_approx (1 + distinct clause-like predicates); heuristic, not gold",
+    "mean_dependency_depth": "mean over sentences of max root-path length (nlp.syntax dependency_depth; root word counted as 1)",
+    "p90/max_dependency_depth": "nearest-rank 90th percentile / maximum of per-sentence depth",
+    "pct_change": "100*(S-O)/O; null when O is 0"
+  },
+  "caveat": "Sentence length drop alone does not prove syntactic or argumentative complexity dropped proportionally. Stanza sentence segmentation of S may differ from Day 4 splitting boundaries.",
+  "summary": {
+    "full_document": {
+      "all_17": {
+        "n_papers": 17,
+        "paragraph_count": {
+          "mean_original": 74.23529411764706,
+          "mean_simplified": 74.23529411764706,
+          "mean_delta": 0.0,
+          "median_delta": 0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 289.1764705882353,
+          "mean_simplified": 319.47058823529414,
+          "mean_delta": 30.294117647058822,
+          "median_delta": 29,
+          "mean_pct_change": 11.172262512268468,
+          "median_pct_change": 10.56910569105691,
+          "min_pct_change": 5.8,
+          "max_pct_change": 20.095693779904305
+        },
+        "mean_sentence_words": {
+          "mean_original": 20.593637278688192,
+          "mean_simplified": 18.558021666627564,
+          "mean_delta": -2.035615612060628,
+          "median_delta": -2.045970827355333,
+          "mean_pct_change": -9.714915554067359,
+          "median_pct_change": -9.179442340496298,
+          "min_pct_change": -16.71538897488603,
+          "max_pct_change": -5.263573673672562
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.25292394899883,
+          "mean_simplified": 2.04219622511249,
+          "mean_delta": -0.2107277238863397,
+          "median_delta": -0.20618858844035848,
+          "mean_pct_change": -9.244650323728344,
+          "median_pct_change": -9.642713854340432,
+          "min_pct_change": -16.243262245137103,
+          "max_pct_change": -4.883285290268494
+        },
+        "mean_dependency_depth": {
+          "mean_original": 6.040253985053215,
+          "mean_simplified": 5.748428471876196,
+          "mean_delta": -0.29182551317701855,
+          "median_delta": -0.2851494696239154,
+          "mean_pct_change": -4.765853937577951,
+          "median_pct_change": -4.569115095430883,
+          "min_pct_change": -8.689864453508214,
+          "max_pct_change": -2.6132854527924887
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.529411764705882,
+          "mean_simplified": 8.176470588235293,
+          "mean_delta": -0.35294117647058826,
+          "median_delta": 0.0,
+          "mean_pct_change": -4.003267973856209,
+          "median_pct_change": 0.0,
+          "min_pct_change": -12.5,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 21.0,
+          "mean_simplified": 20.41176470588235,
+          "mean_delta": -0.5882352941176471,
+          "median_delta": 0,
+          "mean_pct_change": -1.8460461107519932,
+          "median_pct_change": 0.0,
+          "min_pct_change": -22.5,
+          "max_pct_change": 7.142857142857143
+        }
+      },
+      "overlap_ge_50": {
+        "n_papers": 11,
+        "paragraph_count": {
+          "mean_original": 78.9090909090909,
+          "mean_simplified": 78.9090909090909,
+          "mean_delta": 0.0,
+          "median_delta": 0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 310.09090909090907,
+          "mean_simplified": 342.0,
+          "mean_delta": 31.90909090909091,
+          "median_delta": 29,
+          "mean_pct_change": 11.15125708563991,
+          "median_pct_change": 10.56910569105691,
+          "min_pct_change": 5.8,
+          "max_pct_change": 20.095693779904305
+        },
+        "mean_sentence_words": {
+          "mean_original": 20.79832034716985,
+          "mean_simplified": 18.75105818949797,
+          "mean_delta": -2.0472621576718795,
+          "median_delta": -2.045970827355333,
+          "mean_pct_change": -9.70247019946147,
+          "median_pct_change": -9.179442340496298,
+          "min_pct_change": -16.71538897488603,
+          "max_pct_change": -5.263573673672562
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.276470537819357,
+          "mean_simplified": 2.059662078729512,
+          "mean_delta": -0.21680845908984495,
+          "median_delta": -0.21541706846673092,
+          "mean_pct_change": -9.390417455670333,
+          "median_pct_change": -9.642713854340432,
+          "min_pct_change": -16.243262245137103,
+          "max_pct_change": -4.883285290268494
+        },
+        "mean_dependency_depth": {
+          "mean_original": 6.015282541603212,
+          "mean_simplified": 5.735869339428328,
+          "mean_delta": -0.2794132021748832,
+          "median_delta": -0.2851494696239154,
+          "mean_pct_change": -4.618855197543109,
+          "median_pct_change": -4.569115095430883,
+          "min_pct_change": -8.689864453508214,
+          "max_pct_change": -2.6132854527924887
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.545454545454545,
+          "mean_simplified": 8.090909090909092,
+          "mean_delta": -0.45454545454545453,
+          "median_delta": 0.0,
+          "mean_pct_change": -5.050505050505051,
+          "median_pct_change": 0.0,
+          "min_pct_change": -11.11111111111111,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 21.272727272727273,
+          "mean_simplified": 20.545454545454547,
+          "mean_delta": -0.7272727272727273,
+          "median_delta": 0,
+          "mean_pct_change": -1.396103896103896,
+          "median_pct_change": 0.0,
+          "min_pct_change": -22.5,
+          "max_pct_change": 7.142857142857143
+        }
+      },
+      "overlap_ge_70": {
+        "n_papers": 8,
+        "paragraph_count": {
+          "mean_original": 83.375,
+          "mean_simplified": 83.375,
+          "mean_delta": 0.0,
+          "median_delta": 0.0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 326.625,
+          "mean_simplified": 355.625,
+          "mean_delta": 29.0,
+          "median_delta": 28.0,
+          "mean_pct_change": 9.569456879749117,
+          "median_pct_change": 9.581276496892967,
+          "min_pct_change": 5.8,
+          "max_pct_change": 13.402061855670103
+        },
+        "mean_sentence_words": {
+          "mean_original": 20.621203126563774,
+          "mean_simplified": 18.86258057211622,
+          "mean_delta": -1.7586225544475567,
+          "median_delta": -1.7231223016036932,
+          "mean_pct_change": -8.418643780452953,
+          "median_pct_change": -8.447220301552552,
+          "min_pct_change": -11.417355371900834,
+          "max_pct_change": -5.263573673672562
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.27040077295959,
+          "mean_simplified": 2.0822313998439475,
+          "mean_delta": -0.18816937311564286,
+          "median_delta": -0.17407830247521716,
+          "mean_pct_change": -8.164447125446424,
+          "median_pct_change": -8.049577532757125,
+          "min_pct_change": -11.003236245954689,
+          "max_pct_change": -4.883285290268494
+        },
+        "mean_dependency_depth": {
+          "mean_original": 5.992632482435049,
+          "mean_simplified": 5.752938485731134,
+          "mean_delta": -0.23969399670391456,
+          "median_delta": -0.24964571972166372,
+          "mean_pct_change": -3.97138919962674,
+          "median_pct_change": -4.1960494088025975,
+          "min_pct_change": -5.288315196712575,
+          "max_pct_change": -2.6132854527924887
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.5,
+          "mean_simplified": 8.125,
+          "mean_delta": -0.375,
+          "median_delta": 0.0,
+          "mean_pct_change": -4.166666666666666,
+          "median_pct_change": 0.0,
+          "min_pct_change": -11.11111111111111,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 20.625,
+          "mean_simplified": 20.75,
+          "mean_delta": 0.125,
+          "median_delta": 0.0,
+          "mean_pct_change": 0.8928571428571429,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 7.142857142857143
+        }
+      }
+    },
+    "modified_paragraphs_only": {
+      "all_17": {
+        "n_papers": 17,
+        "paragraph_count": {
+          "mean_original": 22.058823529411764,
+          "mean_simplified": 22.058823529411764,
+          "mean_delta": 0.0,
+          "median_delta": 0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 123.11764705882354,
+          "mean_simplified": 153.41176470588235,
+          "mean_delta": 30.294117647058822,
+          "median_delta": 29,
+          "mean_pct_change": 24.75481662327773,
+          "median_pct_change": 25.210084033613445,
+          "min_pct_change": 18.181818181818183,
+          "max_pct_change": 37.16814159292036
+        },
+        "mean_sentence_words": {
+          "mean_original": 22.032819461179557,
+          "mean_simplified": 17.754499100432582,
+          "mean_delta": -4.278320360746976,
+          "median_delta": -4.173312277931306,
+          "mean_pct_change": -19.24625446733969,
+          "median_pct_change": -19.598427824539282,
+          "min_pct_change": -27.07072802498588,
+          "max_pct_change": -14.666666666666666
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.38944922649594,
+          "mean_simplified": 1.947857590965324,
+          "mean_delta": -0.44159163553061603,
+          "median_delta": -0.4383847498731035,
+          "mean_pct_change": -18.34737472906724,
+          "median_pct_change": -18.538484576220426,
+          "min_pct_change": -26.372569963682977,
+          "max_pct_change": -10.931174089068822
+        },
+        "mean_dependency_depth": {
+          "mean_original": 6.251460043515273,
+          "mean_simplified": 5.635676359798401,
+          "mean_delta": -0.6157836837168723,
+          "median_delta": -0.5845401174168297,
+          "mean_pct_change": -9.764801642477702,
+          "median_pct_change": -9.543097419876302,
+          "min_pct_change": -14.674716165074791,
+          "max_pct_change": -6.256688307055718
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.529411764705882,
+          "mean_simplified": 7.823529411764706,
+          "mean_delta": -0.7058823529411765,
+          "median_delta": -1.0,
+          "mean_pct_change": -8.104575163398692,
+          "median_pct_change": -11.11111111111111,
+          "min_pct_change": -12.5,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 18.41176470588235,
+          "mean_simplified": 16.41176470588235,
+          "mean_delta": -2.0,
+          "median_delta": -1,
+          "mean_pct_change": -10.079454858866624,
+          "median_pct_change": -7.6923076923076925,
+          "min_pct_change": -40.0,
+          "max_pct_change": 7.142857142857143
+        }
+      },
+      "overlap_ge_50": {
+        "n_papers": 11,
+        "paragraph_count": {
+          "mean_original": 22.727272727272727,
+          "mean_simplified": 22.727272727272727,
+          "mean_delta": 0.0,
+          "median_delta": 0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 127.72727272727273,
+          "mean_simplified": 159.63636363636363,
+          "mean_delta": 31.90909090909091,
+          "median_delta": 29,
+          "mean_pct_change": 25.12091799555044,
+          "median_pct_change": 25.730994152046783,
+          "min_pct_change": 18.243243243243242,
+          "max_pct_change": 37.16814159292036
+        },
+        "mean_sentence_words": {
+          "mean_original": 22.435223766131188,
+          "mean_simplified": 18.028527095500305,
+          "mean_delta": -4.4066966706308826,
+          "median_delta": -4.392307692307693,
+          "mean_pct_change": -19.50530795499221,
+          "median_pct_change": -19.98298094277341,
+          "min_pct_change": -27.07072802498588,
+          "max_pct_change": -14.666666666666666
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.443836632754191,
+          "mean_simplified": 1.979319165149368,
+          "mean_delta": -0.4645174676048228,
+          "median_delta": -0.4598039215686276,
+          "mean_pct_change": -18.86841693013534,
+          "median_pct_change": -18.834163438479994,
+          "min_pct_change": -26.372569963682977,
+          "max_pct_change": -14.538457694037692
+        },
+        "mean_dependency_depth": {
+          "mean_original": 6.267067203042746,
+          "mean_simplified": 5.654719130832446,
+          "mean_delta": -0.6123480722102997,
+          "median_delta": -0.5845401174168297,
+          "mean_pct_change": -9.733686374622666,
+          "median_pct_change": -9.577331226010374,
+          "min_pct_change": -14.674716165074791,
+          "max_pct_change": -6.256688307055718
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.545454545454545,
+          "mean_simplified": 7.909090909090909,
+          "mean_delta": -0.6363636363636364,
+          "median_delta": -1.0,
+          "mean_pct_change": -7.196969696969696,
+          "median_pct_change": -11.11111111111111,
+          "min_pct_change": -12.5,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 19.545454545454547,
+          "mean_simplified": 17.272727272727273,
+          "mean_delta": -2.272727272727273,
+          "median_delta": 0,
+          "mean_pct_change": -10.067432567432569,
+          "median_pct_change": 0.0,
+          "min_pct_change": -40.0,
+          "max_pct_change": 7.142857142857143
+        }
+      },
+      "overlap_ge_70": {
+        "n_papers": 8,
+        "paragraph_count": {
+          "mean_original": 21.5,
+          "mean_simplified": 21.5,
+          "mean_delta": 0.0,
+          "median_delta": 0.0,
+          "mean_pct_change": 0.0,
+          "median_pct_change": 0.0,
+          "min_pct_change": 0.0,
+          "max_pct_change": 0.0
+        },
+        "sentence_count": {
+          "mean_original": 123.375,
+          "mean_simplified": 152.375,
+          "mean_delta": 29.0,
+          "median_delta": 28.0,
+          "mean_pct_change": 23.612916958559914,
+          "median_pct_change": 25.36549707602339,
+          "min_pct_change": 18.243243243243242,
+          "max_pct_change": 28.8135593220339
+        },
+        "mean_sentence_words": {
+          "mean_original": 22.454968524860043,
+          "mean_simplified": 18.283507948930303,
+          "mean_delta": -4.171460575929737,
+          "median_delta": -4.2268624004854125,
+          "mean_pct_change": -18.49598209799358,
+          "median_pct_change": -19.60428508418132,
+          "min_pct_change": -22.163182245103844,
+          "max_pct_change": -14.666666666666666
+        },
+        "mean_clauses_per_sentence": {
+          "mean_original": 2.4865494011630425,
+          "mean_simplified": 2.038268229554459,
+          "mean_delta": -0.4482811716085836,
+          "median_delta": -0.45027855286848095,
+          "mean_pct_change": -17.916572183120785,
+          "median_pct_change": -18.68632400735021,
+          "min_pct_change": -22.368421052631582,
+          "max_pct_change": -14.538457694037692
+        },
+        "mean_dependency_depth": {
+          "mean_original": 6.2834524800916185,
+          "mean_simplified": 5.699296034709338,
+          "mean_delta": -0.5841564453822807,
+          "median_delta": -0.5808414872798431,
+          "mean_pct_change": -9.259452243293614,
+          "median_pct_change": -9.42807764791561,
+          "min_pct_change": -11.658758099903052,
+          "max_pct_change": -6.256688307055718
+        },
+        "p90_dependency_depth": {
+          "mean_original": 8.625,
+          "mean_simplified": 8.0,
+          "mean_delta": -0.625,
+          "median_delta": -1.0,
+          "mean_pct_change": -6.944444444444445,
+          "median_pct_change": -11.11111111111111,
+          "min_pct_change": -11.11111111111111,
+          "max_pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "mean_original": 18.375,
+          "mean_simplified": 16.625,
+          "mean_delta": -1.75,
+          "median_delta": -0.5,
+          "mean_pct_change": -10.405219780219781,
+          "median_pct_change": -4.166666666666667,
+          "min_pct_change": -40.0,
+          "max_pct_change": 7.142857142857143
+        }
+      }
+    }
+  },
+  "per_paper": [
+    {
+      "paper_id": "URI2aAQiQC",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 34,
+      "full_document": {
+        "paragraph_count": {
+          "original": 88,
+          "simplified": 88,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 275,
+          "simplified": 309,
+          "delta": 34,
+          "pct_change": 12.363636363636363
+        },
+        "mean_sentence_words": {
+          "original": 23.189090909090908,
+          "simplified": 20.663430420711975,
+          "delta": -2.525660488378932,
+          "pct_change": -10.89158905918467
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.4363636363636365,
+          "simplified": 2.168284789644013,
+          "delta": -0.26807884671962334,
+          "pct_change": -11.003236245954689
+        },
+        "mean_dependency_depth": {
+          "original": 6.287272727272727,
+          "simplified": 6.0,
+          "delta": -0.2872727272727271,
+          "pct_change": -4.569115095430883
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 16,
+          "simplified": 16,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 24,
+          "simplified": 24,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 118,
+          "simplified": 152,
+          "delta": 34,
+          "pct_change": 28.8135593220339
+        },
+        "mean_sentence_words": {
+          "original": 25.64406779661017,
+          "simplified": 19.960526315789473,
+          "delta": -5.683541480820697,
+          "pct_change": -22.163182245103844
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.669491525423729,
+          "simplified": 2.0723684210526314,
+          "delta": -0.5971231043710974,
+          "pct_change": -22.368421052631582
+        },
+        "mean_dependency_depth": {
+          "original": 6.593220338983051,
+          "simplified": 5.940789473684211,
+          "delta": -0.6524308652988404,
+          "pct_change": -9.895480990393724
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 15,
+          "simplified": 11,
+          "delta": -4,
+          "pct_change": -26.666666666666668
+        }
+      },
+      "char_count": {
+        "original": 66698,
+        "simplified": 66758
+      }
+    },
+    {
+      "paper_id": "YZoGmJrOS9",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 17,
+      "full_document": {
+        "paragraph_count": {
+          "original": 54,
+          "simplified": 54,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 219,
+          "simplified": 236,
+          "delta": 17,
+          "pct_change": 7.762557077625571
+        },
+        "mean_sentence_words": {
+          "original": 18.337899543378995,
+          "simplified": 17.08050847457627,
+          "delta": -1.2573910688027254,
+          "pct_change": -6.856788945911276
+        },
+        "mean_clauses_per_sentence": {
+          "original": 1.8858447488584476,
+          "simplified": 1.7627118644067796,
+          "delta": -0.12313288445166792,
+          "pct_change": -6.529322444289413
+        },
+        "mean_dependency_depth": {
+          "original": 5.538812785388128,
+          "simplified": 5.3940677966101696,
+          "delta": -0.14474498877795838,
+          "pct_change": -2.6132854527924887
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 14,
+          "simplified": 14,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 15,
+          "simplified": 15,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 90,
+          "simplified": 107,
+          "delta": 17,
+          "pct_change": 18.88888888888889
+        },
+        "mean_sentence_words": {
+          "original": 20.322222222222223,
+          "simplified": 17.233644859813083,
+          "delta": -3.08857736240914,
+          "pct_change": -15.198029667404187
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.077777777777778,
+          "simplified": 1.7757009345794392,
+          "delta": -0.3020768431983387,
+          "pct_change": -14.538457694037692
+        },
+        "mean_dependency_depth": {
+          "original": 5.822222222222222,
+          "simplified": 5.457943925233645,
+          "delta": -0.3642782969885774,
+          "pct_change": -6.256688307055718
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 13,
+          "simplified": 11,
+          "delta": -2,
+          "pct_change": -15.384615384615385
+        }
+      },
+      "char_count": {
+        "original": 47422,
+        "simplified": 47514
+      }
+    },
+    {
+      "paper_id": "ZHMYXfk4b1",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 29,
+      "full_document": {
+        "paragraph_count": {
+          "original": 78,
+          "simplified": 78,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 335,
+          "simplified": 364,
+          "delta": 29,
+          "pct_change": 8.656716417910447
+        },
+        "mean_sentence_words": {
+          "original": 18.2,
+          "simplified": 16.766483516483518,
+          "delta": -1.433516483516481,
+          "pct_change": -7.876464195145502
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.1044776119402986,
+          "simplified": 1.956043956043956,
+          "delta": -0.1484336558963426,
+          "pct_change": -7.053230457485783
+        },
+        "mean_dependency_depth": {
+          "original": 5.731343283582089,
+          "simplified": 5.5,
+          "delta": -0.23134328358208922,
+          "pct_change": -4.036458333333328
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 14,
+          "simplified": 15,
+          "delta": 1,
+          "pct_change": 7.142857142857143
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 19,
+          "simplified": 19,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 110,
+          "simplified": 139,
+          "delta": 29,
+          "pct_change": 26.363636363636363
+        },
+        "mean_sentence_words": {
+          "original": 22.4,
+          "simplified": 17.769784172661872,
+          "delta": -4.630215827338127,
+          "pct_change": -20.67060637204521
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.481818181818182,
+          "simplified": 2.014388489208633,
+          "delta": -0.4674296926095489,
+          "pct_change": -18.834163438479994
+        },
+        "mean_dependency_depth": {
+          "original": 6.409090909090909,
+          "simplified": 5.661870503597123,
+          "delta": -0.7472204054937865,
+          "pct_change": -11.658758099903052
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 14,
+          "simplified": 15,
+          "delta": 1,
+          "pct_change": 7.142857142857143
+        }
+      },
+      "char_count": {
+        "original": 63248,
+        "simplified": 63297
+      }
+    },
+    {
+      "paper_id": "ZJZqO4grws",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 32,
+      "full_document": {
+        "paragraph_count": {
+          "original": 52,
+          "simplified": 52,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 213,
+          "simplified": 244,
+          "delta": 31,
+          "pct_change": 14.553990610328638
+        },
+        "mean_sentence_words": {
+          "original": 25.976525821596244,
+          "simplified": 22.700819672131146,
+          "delta": -3.2757061494650976,
+          "pct_change": -12.610255012399525
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.7183098591549295,
+          "simplified": 2.4344262295081966,
+          "delta": -0.28388362964673286,
+          "pct_change": -10.443387411874628
+        },
+        "mean_dependency_depth": {
+          "original": 7.525821596244131,
+          "simplified": 6.938524590163935,
+          "delta": -0.5872970060801963,
+          "pct_change": -7.803759344671355
+        },
+        "p90_dependency_depth": {
+          "original": 10.0,
+          "simplified": 10.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 32,
+          "simplified": 32,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 22,
+          "simplified": 22,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 121,
+          "simplified": 152,
+          "delta": 31,
+          "pct_change": 25.619834710743802
+        },
+        "mean_sentence_words": {
+          "original": 26.776859504132233,
+          "simplified": 21.355263157894736,
+          "delta": -5.4215963462374965,
+          "pct_change": -20.24731968810917
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.768595041322314,
+          "simplified": 2.3026315789473686,
+          "delta": -0.46596346237494535,
+          "pct_change": -16.830322073841312
+        },
+        "mean_dependency_depth": {
+          "original": 7.809917355371901,
+          "simplified": 6.809210526315789,
+          "delta": -1.0007068290561119,
+          "pct_change": -12.813283208020056
+        },
+        "p90_dependency_depth": {
+          "original": 10.0,
+          "simplified": 9.0,
+          "delta": -1.0,
+          "pct_change": -10.0
+        },
+        "max_dependency_depth": {
+          "original": 32,
+          "simplified": 32,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 60932,
+        "simplified": 60987
+      }
+    },
+    {
+      "paper_id": "a648X9AoL4",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 27,
+      "full_document": {
+        "paragraph_count": {
+          "original": 39,
+          "simplified": 39,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 257,
+          "simplified": 284,
+          "delta": 27,
+          "pct_change": 10.505836575875486
+        },
+        "mean_sentence_words": {
+          "original": 22.31906614785992,
+          "simplified": 20.306338028169016,
+          "delta": -2.0127281196909053,
+          "pct_change": -9.017976407959601
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.595330739299611,
+          "simplified": 2.3450704225352115,
+          "delta": -0.2502603167643995,
+          "pct_change": -9.642713854340432
+        },
+        "mean_dependency_depth": {
+          "original": 6.151750972762646,
+          "simplified": 5.883802816901408,
+          "delta": -0.2679481558612382,
+          "pct_change": -4.355640484271867
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 19,
+          "simplified": 19,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 17,
+          "simplified": 17,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 148,
+          "simplified": 175,
+          "delta": 27,
+          "pct_change": 18.243243243243242
+        },
+        "mean_sentence_words": {
+          "original": 23.25,
+          "simplified": 19.84,
+          "delta": -3.41,
+          "pct_change": -14.666666666666666
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.77027027027027,
+          "simplified": 2.337142857142857,
+          "delta": -0.433127413127413,
+          "pct_change": -15.634843205574906
+        },
+        "mean_dependency_depth": {
+          "original": 6.297297297297297,
+          "simplified": 5.84,
+          "delta": -0.4572972972972975,
+          "pct_change": -7.2618025751073
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 18,
+          "simplified": 18,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 47075,
+        "simplified": 47265
+      }
+    },
+    {
+      "paper_id": "biaOpY5gAo",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 30,
+      "full_document": {
+        "paragraph_count": {
+          "original": 62,
+          "simplified": 62,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 204,
+          "simplified": 234,
+          "delta": 30,
+          "pct_change": 14.705882352941176
+        },
+        "mean_sentence_words": {
+          "original": 19.57843137254902,
+          "simplified": 17.162393162393162,
+          "delta": -2.4160382101558575,
+          "pct_change": -12.340305329789558
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.0441176470588234,
+          "simplified": 1.794871794871795,
+          "delta": -0.24924585218702844,
+          "pct_change": -12.193322265264701
+        },
+        "mean_dependency_depth": {
+          "original": 5.926470588235294,
+          "simplified": 5.602564102564102,
+          "delta": -0.3239064856711922,
+          "pct_change": -5.4654196093402145
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 12,
+          "simplified": 11,
+          "delta": -1,
+          "pct_change": -8.333333333333334
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 23,
+          "simplified": 23,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 94,
+          "simplified": 124,
+          "delta": 30,
+          "pct_change": 31.914893617021278
+        },
+        "mean_sentence_words": {
+          "original": 21.680851063829788,
+          "simplified": 16.612903225806452,
+          "delta": -5.067947838023336,
+          "pct_change": -23.375225553198902
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.223404255319149,
+          "simplified": 1.7096774193548387,
+          "delta": -0.5137268359643101,
+          "pct_change": -23.10541750270103
+        },
+        "mean_dependency_depth": {
+          "original": 6.148936170212766,
+          "simplified": 5.483870967741935,
+          "delta": -0.6650652024708306,
+          "pct_change": -10.815939278937384
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 12,
+          "simplified": 11,
+          "delta": -1,
+          "pct_change": -8.333333333333334
+        }
+      },
+      "char_count": {
+        "original": 52178,
+        "simplified": 52318
+      }
+    },
+    {
+      "paper_id": "cx8lw7WXY4",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 28,
+      "full_document": {
+        "paragraph_count": {
+          "original": 62,
+          "simplified": 62,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 241,
+          "simplified": 269,
+          "delta": 28,
+          "pct_change": 11.618257261410788
+        },
+        "mean_sentence_words": {
+          "original": 20.518672199170126,
+          "simplified": 18.460966542750928,
+          "delta": -2.0577056564191984,
+          "pct_change": -10.02845426080944
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.016597510373444,
+          "simplified": 1.8104089219330854,
+          "delta": -0.20618858844035848,
+          "pct_change": -10.224578151054814
+        },
+        "mean_dependency_depth": {
+          "original": 5.66390041493776,
+          "simplified": 5.37546468401487,
+          "delta": -0.28843573092289,
+          "pct_change": -5.092528289554321
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 16,
+          "simplified": 16,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 22,
+          "simplified": 22,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 133,
+          "simplified": 161,
+          "delta": 28,
+          "pct_change": 21.05263157894737
+        },
+        "mean_sentence_words": {
+          "original": 21.015037593984964,
+          "simplified": 17.490683229813666,
+          "delta": -3.524354364171298,
+          "pct_change": -16.770630784786498
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.0,
+          "simplified": 1.6583850931677018,
+          "delta": -0.3416149068322982,
+          "pct_change": -17.08074534161491
+        },
+        "mean_dependency_depth": {
+          "original": 5.7293233082706765,
+          "simplified": 5.236024844720497,
+          "delta": -0.4932984635501798,
+          "pct_change": -8.610065046217048
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 7.0,
+          "delta": -1.0,
+          "pct_change": -12.5
+        },
+        "max_dependency_depth": {
+          "original": 10,
+          "simplified": 10,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 57515,
+        "simplified": 57612
+      }
+    },
+    {
+      "paper_id": "h8goI8uPXM",
+      "version_overlap_tier": "medium_50_to_70",
+      "effective_changes": 43,
+      "full_document": {
+        "paragraph_count": {
+          "original": 66,
+          "simplified": 66,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 209,
+          "simplified": 251,
+          "delta": 42,
+          "pct_change": 20.095693779904305
+        },
+        "mean_sentence_words": {
+          "original": 22.535885167464116,
+          "simplified": 18.768924302788843,
+          "delta": -3.766960864675273,
+          "pct_change": -16.71538897488603
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.4401913875598087,
+          "simplified": 2.043824701195219,
+          "delta": -0.3963666863645896,
+          "pct_change": -16.243262245137103
+        },
+        "mean_dependency_depth": {
+          "original": 6.043062200956938,
+          "simplified": 5.51792828685259,
+          "delta": -0.5251339141043481,
+          "pct_change": -8.689864453508214
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 16,
+          "simplified": 16,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 27,
+          "simplified": 27,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 113,
+          "simplified": 155,
+          "delta": 42,
+          "pct_change": 37.16814159292036
+        },
+        "mean_sentence_words": {
+          "original": 24.76991150442478,
+          "simplified": 18.06451612903226,
+          "delta": -6.70539537539252,
+          "pct_change": -27.07072802498588
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.672566371681416,
+          "simplified": 1.967741935483871,
+          "delta": -0.7048244361975451,
+          "pct_change": -26.372569963682977
+        },
+        "mean_dependency_depth": {
+          "original": 6.336283185840708,
+          "simplified": 5.406451612903226,
+          "delta": -0.9298315729374824,
+          "pct_change": -14.674716165074791
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 16,
+          "simplified": 16,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 48001,
+        "simplified": 48076
+      }
+    },
+    {
+      "paper_id": "kJHKkRAZ0W",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 26,
+      "full_document": {
+        "paragraph_count": {
+          "original": 57,
+          "simplified": 57,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 246,
+          "simplified": 272,
+          "delta": 26,
+          "pct_change": 10.56910569105691
+        },
+        "mean_sentence_words": {
+          "original": 22.288617886178862,
+          "simplified": 20.24264705882353,
+          "delta": -2.045970827355333,
+          "pct_change": -9.179442340496298
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.1504065040650406,
+          "simplified": 1.9558823529411764,
+          "delta": -0.19452415112386423,
+          "pct_change": -9.045924608028468
+        },
+        "mean_dependency_depth": {
+          "original": 6.284552845528455,
+          "simplified": 5.952205882352941,
+          "delta": -0.3323469631755138,
+          "pct_change": -5.288315196712575
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 38,
+          "simplified": 38,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 19,
+          "simplified": 19,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 104,
+          "simplified": 130,
+          "delta": 26,
+          "pct_change": 25.0
+        },
+        "mean_sentence_words": {
+          "original": 22.846153846153847,
+          "simplified": 18.453846153846154,
+          "delta": -4.392307692307693,
+          "pct_change": -19.22558922558923
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.2788461538461537,
+          "simplified": 1.8461538461538463,
+          "delta": -0.4326923076923075,
+          "pct_change": -18.98734177215189
+        },
+        "mean_dependency_depth": {
+          "original": 6.375,
+          "simplified": 5.661538461538462,
+          "delta": -0.7134615384615381,
+          "pct_change": -11.191553544494715
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 38,
+          "simplified": 38,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 57013,
+        "simplified": 57182
+      }
+    },
+    {
+      "paper_id": "qNYYb4nOKA",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 27,
+      "full_document": {
+        "paragraph_count": {
+          "original": 46,
+          "simplified": 46,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 194,
+          "simplified": 220,
+          "delta": 26,
+          "pct_change": 13.402061855670103
+        },
+        "mean_sentence_words": {
+          "original": 21.54639175257732,
+          "simplified": 19.086363636363636,
+          "delta": -2.4600281162136852,
+          "pct_change": -11.417355371900834
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.463917525773196,
+          "simplified": 2.2045454545454546,
+          "delta": -0.2593720712277414,
+          "pct_change": -10.526816279954357
+        },
+        "mean_dependency_depth": {
+          "original": 6.020618556701031,
+          "simplified": 5.713636363636364,
+          "delta": -0.306982193064667,
+          "pct_change": -5.098848069738476
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 17,
+          "simplified": 17,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 18,
+          "simplified": 18,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 100,
+          "simplified": 126,
+          "delta": 26,
+          "pct_change": 26.0
+        },
+        "mean_sentence_words": {
+          "original": 23.13,
+          "simplified": 18.50793650793651,
+          "delta": -4.622063492063489,
+          "pct_change": -19.98298094277341
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.65,
+          "simplified": 2.1587301587301586,
+          "delta": -0.4912698412698413,
+          "pct_change": -18.538484576220426
+        },
+        "mean_dependency_depth": {
+          "original": 6.22,
+          "simplified": 5.642857142857143,
+          "delta": -0.5771428571428565,
+          "pct_change": -9.278824069820844
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 17,
+          "simplified": 17,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 42375,
+        "simplified": 42484
+      }
+    },
+    {
+      "paper_id": "rcch4UsMBi",
+      "version_overlap_tier": "medium_50_to_70",
+      "effective_changes": 33,
+      "full_document": {
+        "paragraph_count": {
+          "original": 46,
+          "simplified": 46,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 272,
+          "simplified": 305,
+          "delta": 33,
+          "pct_change": 12.132352941176471
+        },
+        "mean_sentence_words": {
+          "original": 20.011029411764707,
+          "simplified": 17.852459016393443,
+          "delta": -2.158570395371264,
+          "pct_change": -10.78690331693889
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.172794117647059,
+          "simplified": 1.957377049180328,
+          "delta": -0.21541706846673092,
+          "pct_change": -9.91428809186985
+        },
+        "mean_dependency_depth": {
+          "original": 6.029411764705882,
+          "simplified": 5.744262295081967,
+          "delta": -0.2851494696239154,
+          "pct_change": -4.729308276689329
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 13,
+          "simplified": 13,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 20,
+          "simplified": 20,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 145,
+          "simplified": 178,
+          "delta": 33,
+          "pct_change": 22.75862068965517
+        },
+        "mean_sentence_words": {
+          "original": 20.29655172413793,
+          "simplified": 16.54494382022472,
+          "delta": -3.751607903913211,
+          "pct_change": -18.483966906809908
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.117241379310345,
+          "simplified": 1.7584269662921348,
+          "delta": -0.35881441301821004,
+          "pct_change": -16.94726054972002
+        },
+        "mean_dependency_depth": {
+          "original": 6.027586206896552,
+          "simplified": 5.53932584269663,
+          "delta": -0.48826036419992214,
+          "pct_change": -8.100429383179486
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 12,
+          "simplified": 12,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "char_count": {
+        "original": 77067,
+        "simplified": 77110
+      }
+    },
+    {
+      "paper_id": "sxZlp9ZoHD",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 21,
+      "full_document": {
+        "paragraph_count": {
+          "original": 58,
+          "simplified": 58,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 252,
+          "simplified": 272,
+          "delta": 20,
+          "pct_change": 7.936507936507937
+        },
+        "mean_sentence_words": {
+          "original": 16.123015873015873,
+          "simplified": 14.981617647058824,
+          "delta": -1.1413982259570492,
+          "pct_change": -7.079309695820241
+        },
+        "mean_clauses_per_sentence": {
+          "original": 1.9246031746031746,
+          "simplified": 1.8272058823529411,
+          "delta": -0.09739729225023352,
+          "pct_change": -5.060642813826567
+        },
+        "mean_dependency_depth": {
+          "original": 5.408730158730159,
+          "simplified": 5.194852941176471,
+          "delta": -0.21387721755368805,
+          "pct_change": -3.954296318674203
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 7.0,
+          "delta": -1.0,
+          "pct_change": -12.5
+        },
+        "max_dependency_depth": {
+          "original": 15,
+          "simplified": 15,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 17,
+          "simplified": 17,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 110,
+          "simplified": 130,
+          "delta": 20,
+          "pct_change": 18.181818181818183
+        },
+        "mean_sentence_words": {
+          "original": 17.4,
+          "simplified": 14.815384615384616,
+          "delta": -2.5846153846153825,
+          "pct_change": -14.854111405835532
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.0727272727272728,
+          "simplified": 1.8461538461538463,
+          "delta": -0.2265734265734265,
+          "pct_change": -10.931174089068822
+        },
+        "mean_dependency_depth": {
+          "original": 5.709090909090909,
+          "simplified": 5.2153846153846155,
+          "delta": -0.4937062937062935,
+          "pct_change": -8.647721705046541
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 7.0,
+          "delta": -1.0,
+          "pct_change": -12.5
+        },
+        "max_dependency_depth": {
+          "original": 15,
+          "simplified": 13,
+          "delta": -2,
+          "pct_change": -13.333333333333334
+        }
+      },
+      "char_count": {
+        "original": 48762,
+        "simplified": 48850
+      }
+    },
+    {
+      "paper_id": "uNZpvFlsg9",
+      "version_overlap_tier": "medium_50_to_70",
+      "effective_changes": 44,
+      "full_document": {
+        "paragraph_count": {
+          "original": 89,
+          "simplified": 89,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 317,
+          "simplified": 361,
+          "delta": 44,
+          "pct_change": 13.8801261829653
+        },
+        "mean_sentence_words": {
+          "original": 21.264984227129336,
+          "simplified": 18.73961218836565,
+          "delta": -2.5253720387636847,
+          "pct_change": -11.875729658627623
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.2649842271293377,
+          "simplified": 1.997229916897507,
+          "delta": -0.2677543102318307,
+          "pct_change": -11.82146467179531
+        },
+        "mean_dependency_depth": {
+          "original": 6.1545741324921135,
+          "simplified": 5.808864265927978,
+          "delta": -0.3457098665641354,
+          "pct_change": -5.617120845762733
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 40,
+          "simplified": 31,
+          "delta": -9,
+          "pct_change": -22.5
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 31,
+          "simplified": 31,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 160,
+          "simplified": 204,
+          "delta": 44,
+          "pct_change": 27.5
+        },
+        "mean_sentence_words": {
+          "original": 22.08125,
+          "simplified": 17.436274509803923,
+          "delta": -4.644975490196078,
+          "pct_change": -21.035835789169898
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.2,
+          "simplified": 1.7401960784313726,
+          "delta": -0.4598039215686276,
+          "pct_change": -20.900178253119435
+        },
+        "mean_dependency_depth": {
+          "original": 6.30625,
+          "simplified": 5.661764705882353,
+          "delta": -0.6444852941176471,
+          "pct_change": -10.219786626246139
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 7.0,
+          "delta": -1.0,
+          "pct_change": -12.5
+        },
+        "max_dependency_depth": {
+          "original": 40,
+          "simplified": 29,
+          "delta": -11,
+          "pct_change": -27.5
+        }
+      },
+      "char_count": {
+        "original": 90696,
+        "simplified": 90851
+      }
+    },
+    {
+      "paper_id": "uS9RZH6K65",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 24,
+      "full_document": {
+        "paragraph_count": {
+          "original": 72,
+          "simplified": 72,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 286,
+          "simplified": 311,
+          "delta": 25,
+          "pct_change": 8.741258741258742
+        },
+        "mean_sentence_words": {
+          "original": 20.353146853146853,
+          "simplified": 18.768488745980708,
+          "delta": -1.5846581071661454,
+          "pct_change": -7.785813754501247
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.541958041958042,
+          "simplified": 2.35048231511254,
+          "delta": -0.19147572684550207,
+          "pct_change": -7.532607686081648
+        },
+        "mean_dependency_depth": {
+          "original": 6.230769230769231,
+          "simplified": 5.977491961414791,
+          "delta": -0.25327726935443984,
+          "pct_change": -4.064943829145331
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 9.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 35,
+          "simplified": 35,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 18,
+          "simplified": 18,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 111,
+          "simplified": 136,
+          "delta": 25,
+          "pct_change": 22.52252252252252
+        },
+        "mean_sentence_words": {
+          "original": 19.603603603603602,
+          "simplified": 16.11764705882353,
+          "delta": -3.4859565447800733,
+          "pct_change": -17.782223183391
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.3963963963963963,
+          "simplified": 1.9852941176470589,
+          "delta": -0.41110227874933747,
+          "pct_change": -17.15501990269792
+        },
+        "mean_dependency_depth": {
+          "original": 5.72972972972973,
+          "simplified": 5.242647058823529,
+          "delta": -0.48708267090620083,
+          "pct_change": -8.50097114317426
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 7.0,
+          "delta": -1.0,
+          "pct_change": -12.5
+        },
+        "max_dependency_depth": {
+          "original": 16,
+          "simplified": 11,
+          "delta": -5,
+          "pct_change": -31.25
+        }
+      },
+      "char_count": {
+        "original": 67825,
+        "simplified": 67883
+      }
+    },
+    {
+      "paper_id": "uvvVjWP1aj",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 44,
+      "full_document": {
+        "paragraph_count": {
+          "original": 174,
+          "simplified": 174,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 587,
+          "simplified": 631,
+          "delta": 44,
+          "pct_change": 7.4957410562180575
+        },
+        "mean_sentence_words": {
+          "original": 17.45655877342419,
+          "simplified": 16.26148969889065,
+          "delta": -1.1950690745335422,
+          "pct_change": -6.845960249352876
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.3168654173764907,
+          "simplified": 2.1632329635499206,
+          "delta": -0.1536324538265701,
+          "pct_change": -6.631047823249753
+        },
+        "mean_dependency_depth": {
+          "original": 5.432708688245315,
+          "simplified": 5.277337559429477,
+          "delta": -0.1553711288158377,
+          "pct_change": -2.85992011962674
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 12,
+          "simplified": 12,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 36,
+          "simplified": 36,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 171,
+          "simplified": 215,
+          "delta": 44,
+          "pct_change": 25.730994152046783
+        },
+        "mean_sentence_words": {
+          "original": 20.16374269005848,
+          "simplified": 16.10232558139535,
+          "delta": -4.061417108663132,
+          "pct_change": -20.142178816165767
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.6491228070175437,
+          "simplified": 2.130232558139535,
+          "delta": -0.5188902488780087,
+          "pct_change": -19.587247805328808
+        },
+        "mean_dependency_depth": {
+          "original": 6.023391812865497,
+          "simplified": 5.446511627906977,
+          "delta": -0.5768801849585197,
+          "pct_change": -9.577331226010374
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 12,
+          "simplified": 11,
+          "delta": -1,
+          "pct_change": -8.333333333333334
+        }
+      },
+      "char_count": {
+        "original": 98782,
+        "simplified": 98896
+      }
+    },
+    {
+      "paper_id": "vYmvgxpgwH",
+      "version_overlap_tier": "low_lt_50",
+      "effective_changes": 30,
+      "full_document": {
+        "paragraph_count": {
+          "original": 88,
+          "simplified": 88,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 309,
+          "simplified": 339,
+          "delta": 30,
+          "pct_change": 9.70873786407767
+        },
+        "mean_sentence_words": {
+          "original": 18.76051779935275,
+          "simplified": 17.150442477876105,
+          "delta": -1.6100753214766463,
+          "pct_change": -8.582254171748898
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.01294498381877,
+          "simplified": 1.8436578171091444,
+          "delta": -0.16928716670962562,
+          "pct_change": -8.40992516290584
+        },
+        "mean_dependency_depth": {
+          "original": 5.760517799352751,
+          "simplified": 5.539823008849558,
+          "delta": -0.22069479050319352,
+          "pct_change": -3.83116237446555
+        },
+        "p90_dependency_depth": {
+          "original": 8.0,
+          "simplified": 8.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 13,
+          "simplified": 12,
+          "delta": -1,
+          "pct_change": -7.6923076923076925
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 23,
+          "simplified": 23,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 119,
+          "simplified": 149,
+          "delta": 30,
+          "pct_change": 25.210084033613445
+        },
+        "mean_sentence_words": {
+          "original": 21.294117647058822,
+          "simplified": 17.120805369127517,
+          "delta": -4.173312277931306,
+          "pct_change": -19.598427824539282
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.277310924369748,
+          "simplified": 1.8389261744966443,
+          "delta": -0.4383847498731035,
+          "pct_change": -19.250105252730375
+        },
+        "mean_dependency_depth": {
+          "original": 6.2100840336134455,
+          "simplified": 5.617449664429531,
+          "delta": -0.5926343691839149,
+          "pct_change": -9.543097419876302
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 13,
+          "simplified": 12,
+          "delta": -1,
+          "pct_change": -7.6923076923076925
+        }
+      },
+      "char_count": {
+        "original": 72038,
+        "simplified": 72162
+      }
+    },
+    {
+      "paper_id": "wH36UKML4x",
+      "version_overlap_tier": "high_ge_70",
+      "effective_changes": 29,
+      "full_document": {
+        "paragraph_count": {
+          "original": 131,
+          "simplified": 131,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 500,
+          "simplified": 529,
+          "delta": 29,
+          "pct_change": 5.8
+        },
+        "mean_sentence_words": {
+          "original": 21.632,
+          "simplified": 20.493383742911153,
+          "delta": -1.1386162570888487,
+          "pct_change": -5.263573673672562
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.21,
+          "simplified": 2.1020793950850662,
+          "delta": -0.10792060491493372,
+          "pct_change": -4.883285290268494
+        },
+        "mean_dependency_depth": {
+          "original": 6.494,
+          "simplified": 6.302457466918715,
+          "delta": -0.191542533081285,
+          "pct_change": -2.949530845107561
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 9.0,
+          "delta": 0.0,
+          "pct_change": 0.0
+        },
+        "max_dependency_depth": {
+          "original": 35,
+          "simplified": 35,
+          "delta": 0,
+          "pct_change": 0.0
+        }
+      },
+      "modified_paragraphs_only": {
+        "paragraph_count": {
+          "original": 24,
+          "simplified": 24,
+          "delta": 0,
+          "pct_change": 0.0
+        },
+        "sentence_count": {
+          "original": 146,
+          "simplified": 175,
+          "delta": 29,
+          "pct_change": 19.863013698630137
+        },
+        "mean_sentence_words": {
+          "original": 21.883561643835616,
+          "simplified": 18.4,
+          "delta": -3.4835616438356176,
+          "pct_change": -15.918622848200318
+        },
+        "mean_clauses_per_sentence": {
+          "original": 2.315068493150685,
+          "simplified": 1.9714285714285715,
+          "delta": -0.34363992172211333,
+          "pct_change": -14.843617920540991
+        },
+        "mean_dependency_depth": {
+          "original": 6.527397260273973,
+          "simplified": 5.942857142857143,
+          "delta": -0.5845401174168297,
+          "pct_change": -8.955179133563181
+        },
+        "p90_dependency_depth": {
+          "original": 9.0,
+          "simplified": 8.0,
+          "delta": -1.0,
+          "pct_change": -11.11111111111111
+        },
+        "max_dependency_depth": {
+          "original": 20,
+          "simplified": 12,
+          "delta": -8,
+          "pct_change": -40.0
+        }
+      },
+      "char_count": {
+        "original": 114293,
+        "simplified": 114455
+      }
+    }
+  ]
+}

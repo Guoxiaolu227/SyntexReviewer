@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "seed": 20261127,
+  "budget_cny": 30.0,
+  "manifest_path": "data/metadata/paired_corpus_manifest.json",
+  "d1_prompt_path": "prompts/d1_oneshot_v2.1.txt",
+  "d2_prompt_paths": {
+    "stage1": "prompts/structured/stage1_extract_v1.1.txt",
+    "stage2": "prompts/structured/stage2_propose_v1.txt",
+    "stage3": "prompts/structured/stage3_verify_v1.txt"
+  },
+  "providers": {
+    "deepseek": {
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com",
+      "key_env": "DS_COURSE_KEY",
+      "model": "deepseek-flash",
+      "reported_version_note": "DeepSeek-V4.1-Flash-1017 (API alias deepseek-flash; actual response.model logged per call)",
+      "temperature": 0,
+      "max_tokens": 8192,
+      "timeout_seconds": 180,
+      "max_retries": 2,
+      "response_format": {"type": "json_object"},
+      "extra_body": {"thinking": {"type": "disabled"}},
+      "prices_cny_per_million": {"input_hit": 0.04, "input_miss": 2.0, "output": 8.0},
+      "price_policy": "peak_upper_bound; report offpeak-to-peak range; not actual debit"
+    },
+    "qwen": {
+      "provider": "qwen",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "key_env": "QWEN_API_KEY",
+      "model": "qwen3.8-flash",
+      "reported_version_note": "Qwen3.8-Flash (API alias qwen3.8-flash; actual response.model logged per call)",
+      "temperature": 0,
+      "max_tokens": 8192,
+      "timeout_seconds": 180,
+      "max_retries": 2,
+      "response_format": {"type": "json_object"},
+      "extra_body": {"enable_thinking": false},
+      "prices_cny_per_million": {"input_hit": 0.8, "input_miss": 0.8, "output": 2.7},
+      "price_policy": "listed_unit_price_estimate; not actual debit"
+    }
+  }
+}

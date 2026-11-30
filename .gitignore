@@ -10,6 +10,7 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.pytest_tmp/
 .mypy_cache/
 .ruff_cache/
 .coverage
@@ -22,6 +23,13 @@ htmlcov/
 /data/papers/simplified/*
 !/data/papers/simplified/.gitkeep
 /data/reviews/reviews.jsonl
+
+# Local model run outputs and ledgers (keep .gitkeep)
+/outputs/original/*
+!/outputs/original/.gitkeep
+/outputs/simplified/*
+!/outputs/simplified/.gitkeep
+/outputs/batches/
 
 # Editor and OS files
 .vscode/
