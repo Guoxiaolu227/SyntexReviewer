@@ -1,0 +1,275 @@
+{
+  "checked_at": "2026-11-27",
+  "source_policy": "OpenReview original preferred; title-matched public author/ArXiv copy used when reachable; all revision correspondence is separately tracked and remains unverified.",
+  "selected_paper_count": 20,
+  "retrieved_pdf_count": 17,
+  "retrieval_attempt_history": [
+    {
+      "paper_id": "VD3lb3XWqa",
+      "ok": false,
+      "url": "https://www.cameronwitkowski.com/wp-content/uploads/2024/05/Turing_Test_SA_preprint_final.pdf",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cameronwitkowski.com/wp-content/uploads/2024/05/Turing_Test_SA_preprint_final.pdf"
+    },
+    {
+      "paper_id": "YZoGmJrOS9",
+      "ok": true,
+      "url": "https://arxiv.org/pdf/2411.03945",
+      "source_type": "arxiv",
+      "persistent_id": "2411.03945",
+      "path": "D:\\NJUST\\SyntexReview\\data\\papers\\original\\YZoGmJrOS9\\source.pdf",
+      "sha256": "4af2f2b06494a59c2a7ae4327d24247df1134a8e56ecf177592df1e6eb3d3df1",
+      "bytes": 4836732,
+      "pages": 18,
+      "pdf_text_chars": 41808,
+      "first_page_text": "CAN CUSTOM MODELS LEARN IN-CONTEXT? AN EXPLORATION OF HYBRID ARCHITECTURE PERFORMANCE ON IN-CONTEXT LEARNING TASKS Ryan Campbell∗ UC Berkeley ryancampbell@berkeley.edu Nelson Lojo∗"
+    },
+    {
+      "paper_id": "ZJZqO4grws",
+      "ok": true,
+      "url": "https://arxiv.org/pdf/2410.05975v1",
+      "source_type": "arxiv",
+      "persistent_id": "2410.05975v1",
+      "path": "D:\\NJUST\\SyntexReview\\data\\papers\\original\\ZJZqO4grws\\source.pdf",
+      "sha256": "34fca602b185aa23dc93f3ede55b91f3169ccf37ba563766d2c4770ffa6ada57",
+      "bytes": 1940701,
+      "pages": 14,
+      "pdf_text_chars": 49795,
+      "first_page_text": "CONML: A UNIVERSAL META-LEARNING FRAME- WORK WITH TASK-LEVEL CONTRASTIVE LEARNING Shiguang Wu1 , Yaqing Wang2, Yatao Bian3, Quanming Yao1 1Department of Electronic Engineering, Tsi"
+    },
+    {
+      "paper_id": "sxZlp9ZoHD",
+      "ok": true,
+      "url": "https://arxiv.org/pdf/2307.08621v1",
+      "source_type": "arxiv",
+      "persistent_id": "2307.08621v1",
+      "path": "D:\\NJUST\\SyntexReview\\data\\papers\\original\\sxZlp9ZoHD\\source.pdf",
+      "sha256": "61bc81ca4bf40e0f0b289df45df1747c7bb94ff7f01f9f838dd51d050b0f2d1e",
+      "bytes": 777687,
+      "pages": 14,
+      "pdf_text_chars": 40790,
+      "first_page_text": "Retentive Network: A Successor to Transformer for Large Language Models Yutao Sun∗†‡ Li Dong∗† Shaohan Huang† Shuming Ma† Yuqing Xia† Jilong Xue† Jianyong Wang‡ Furu Wei†⋄ † Micros"
+    },
+    {
+      "paper_id": "vYmvgxpgwH",
+      "ok": true,
+      "url": "https://arxiv.org/pdf/2408.00724",
+      "source_type": "arxiv",
+      "persistent_id": "2408.00724",
+      "path": "D:\\NJUST\\SyntexReview\\data\\papers\\original\\vYmvgxpgwH\\source.pdf",
+      "sha256": "164557164fc8ec0b001bc0fe6f3c4266062b7fbc248e71207ef2bcc20d2b3868",
+      "bytes": 1648328,
+      "pages": 22,
+      "pdf_text_chars": 66491,
+      "first_page_text": "Published as a conference paper at ICLR 2025 INFERENCE SCALING LAWS: AN EMPIRICAL ANALYSIS OF COMPUTE-OPTIMAL INFERENCE FOR LLM PROBLEM-SOLVING Yangzhen Wu1∗, Zhiqing Sun2, Shanda"
+    }
+  ],
+  "results": [
+    {
+      "paper_id": "URI2aAQiQC",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2308.15122",
+      "url": "https://arxiv.org/pdf/2308.15122",
+      "local_file": "data/papers/original/URI2aAQiQC/source.pdf",
+      "sha256": "64d3396ec8fe917659dff3a745685051b091a0865b616c6e80dd1683cd35a585",
+      "pages": 18,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "VD3lb3XWqa",
+      "status": "retrieval_failed",
+      "source_type": "pending_official_openreview_or_traced_author_arxiv",
+      "url": "",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cameronwitkowski.com/wp-content/uploads/2024/05/Turing_Test_SA_preprint_final.pdf",
+      "reason": "Seeded eligible pool: main split, >=1 released annotated weakness, 10000<paper-text chars<80000; full Method/Experiment/Claim screen pending. PDF retrieval failed: HTTPError: 403 Client Error: Forbidden for url: https://www.cameronwitkowski.com/wp-content/uploads/2024/05/Turing_Test_SA_preprint_final.pdf PDF retrieval failed: HTTPError: 403 Client Error: Forbidden for url: https://www.cameronwitkowski.com/wp-content/uploads/2024/05/Turing_Test_SA_preprint_final.pdf The author-hosted candidate PDF returned HTTP 403; OpenReview PDF/API is blocked in this environment. No MinerU parse is available."
+    },
+    {
+      "paper_id": "YZoGmJrOS9",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2411.03945",
+      "url": "https://arxiv.org/pdf/2411.03945",
+      "local_file": "data/papers/original/YZoGmJrOS9/source.pdf",
+      "sha256": "4af2f2b06494a59c2a7ae4327d24247df1134a8e56ecf177592df1e6eb3d3df1",
+      "pages": 18,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "ZHMYXfk4b1",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2309.02848",
+      "url": "https://arxiv.org/pdf/2309.02848",
+      "local_file": "data/papers/original/ZHMYXfk4b1/source.pdf",
+      "sha256": "e301acae6f170a484a3cf3264d30c0c0163b16ab0c7e7e1182332c8ee1697f3d",
+      "pages": 15,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "ZJZqO4grws",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2410.05975v1",
+      "url": "https://arxiv.org/pdf/2410.05975v1",
+      "local_file": "data/papers/original/ZJZqO4grws/source.pdf",
+      "sha256": "34fca602b185aa23dc93f3ede55b91f3169ccf37ba563766d2c4770ffa6ada57",
+      "pages": 14,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "a648X9AoL4",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2305.08291",
+      "url": "https://arxiv.org/pdf/2305.08291",
+      "local_file": "data/papers/original/a648X9AoL4/source.pdf",
+      "sha256": "6934d149ad9eaa5f37160eb7eda5b9cd47ea511d06c8e19f19089ad9bec56e3e",
+      "pages": 11,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "biaOpY5gAo",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2307.05695",
+      "url": "https://arxiv.org/pdf/2307.05695",
+      "local_file": "data/papers/original/biaOpY5gAo/source.pdf",
+      "sha256": "456aa1b49414be59efeb39e23754b81eeb336f1a209fcd773119b565613e392b",
+      "pages": 16,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "cx8lw7WXY4",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2309.14872",
+      "url": "https://arxiv.org/pdf/2309.14872",
+      "local_file": "data/papers/original/cx8lw7WXY4/source.pdf",
+      "sha256": "66b29acc7bd81925a4a93fd1c98aad63f4eadfa702e63d278d47a859305df72d",
+      "pages": 14,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "h8goI8uPXM",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2404.12759",
+      "url": "https://arxiv.org/pdf/2404.12759",
+      "local_file": "data/papers/original/h8goI8uPXM/source.pdf",
+      "sha256": "71a44e88ffcc565c798938a13e0d6266a2abccc48ed888dfa779ae7575dd8dfb",
+      "pages": 10,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "kJHKkRAZ0W",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2306.04099",
+      "url": "https://arxiv.org/pdf/2306.04099",
+      "local_file": "data/papers/original/kJHKkRAZ0W/source.pdf",
+      "sha256": "7cddef7ff951a8f53bec52fe41c6f1460571912601ff9a67e18637f4f1acecde",
+      "pages": 15,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "nkfSodI4ow",
+      "status": "pending_fulltext",
+      "source_type": "pending_official_openreview_or_traced_author_arxiv",
+      "reason": "Seeded eligible pool: main split, >=1 released annotated weakness, 10000<paper-text chars<80000; full Method/Experiment/Claim screen pending. No title-matched public PDF was retrieved in this pass; OpenReview PDF/API is blocked. Full text/source version remains pending."
+    },
+    {
+      "paper_id": "qL4nN6Ew7U",
+      "status": "pending_fulltext",
+      "source_type": "pending_official_openreview_or_traced_author_arxiv",
+      "reason": "Seeded eligible pool: main split, >=1 released annotated weakness, 10000<paper-text chars<80000; full Method/Experiment/Claim screen pending. No title-matched public PDF was retrieved in this pass; OpenReview PDF/API is blocked. Full text/source version remains pending."
+    },
+    {
+      "paper_id": "qNYYb4nOKA",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2404.04068",
+      "url": "https://arxiv.org/pdf/2404.04068",
+      "local_file": "data/papers/original/qNYYb4nOKA/source.pdf",
+      "sha256": "2157b6a8c4a7a0b01f743d92432d6d1e91e5e74c7e179c4c8ca69718f5d0e4b7",
+      "pages": 13,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "rcch4UsMBi",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2402.13064",
+      "url": "https://arxiv.org/pdf/2402.13064",
+      "local_file": "data/papers/original/rcch4UsMBi/source.pdf",
+      "sha256": "545fb1e0a015e135984cbeca74f259ab4dcdf7a1d9bd34ce110fc173eadaaef2",
+      "pages": 18,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "sxZlp9ZoHD",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2307.08621v1",
+      "url": "https://arxiv.org/pdf/2307.08621v1",
+      "local_file": "data/papers/original/sxZlp9ZoHD/source.pdf",
+      "sha256": "61bc81ca4bf40e0f0b289df45df1747c7bb94ff7f01f9f838dd51d050b0f2d1e",
+      "pages": 14,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "uNZpvFlsg9",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2402.01830",
+      "url": "https://arxiv.org/pdf/2402.01830",
+      "local_file": "data/papers/original/uNZpvFlsg9/source.pdf",
+      "sha256": "0b544d35e926577c3faaccb5021c79a3c940d32f362d0ee1b953f6d15e841b6d",
+      "pages": 26,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "uS9RZH6K65",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2404.14890",
+      "url": "https://arxiv.org/pdf/2404.14890",
+      "local_file": "data/papers/original/uS9RZH6K65/source.pdf",
+      "sha256": "4142cafcc48f17a21282188c96298f4d75447c92f1544d5dc19c42a69d37f07a",
+      "pages": 22,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "uvvVjWP1aj",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2406.07358",
+      "url": "https://arxiv.org/pdf/2406.07358",
+      "local_file": "data/papers/original/uvvVjWP1aj/source.pdf",
+      "sha256": "13815a5dfdcf5b8726494d3053aba4581c9738287d2b1d06c3373c17ed9736c5",
+      "pages": 38,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "vYmvgxpgwH",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2408.00724",
+      "url": "https://arxiv.org/pdf/2408.00724",
+      "local_file": "data/papers/original/vYmvgxpgwH/source.pdf",
+      "sha256": "164557164fc8ec0b001bc0fe6f3c4266062b7fbc248e71207ef2bcc20d2b3868",
+      "pages": 22,
+      "review_time_version_match": "unverified"
+    },
+    {
+      "paper_id": "wH36UKML4x",
+      "status": "retrieved_title_matched_public_fulltext_candidate",
+      "source_type": "arxiv",
+      "persistent_identifier": "2410.05345",
+      "url": "https://arxiv.org/pdf/2410.05345",
+      "local_file": "data/papers/original/wH36UKML4x/source.pdf",
+      "sha256": "bc6e0ef5387dadbb24201f4cc6bba565dba505fc810201b1b446fb8f2706adb0",
+      "pages": 28,
+      "review_time_version_match": "unverified"
+    }
+  ]
+}

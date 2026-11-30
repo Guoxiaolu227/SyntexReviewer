@@ -1,0 +1,3039 @@
+{
+  "description": "Automated page/element/asset integrity; not visual or semantic certification.",
+  "results": [
+    {
+      "paper_id": "URI2aAQiQC",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 18,
+      "content_list": "data/papers/original/URI2aAQiQC/mineru/9c0e5a7b-20ad-4a4d-a9ad-334bc52210dc_content_list.json",
+      "content_list_sha256": "ba666d1c25019c12b0d8c54bd6d16182f57f2bc4f38b1a197aa1a82dd284601a",
+      "element_counts": {
+        "text": 129,
+        "aside_text": 1,
+        "header": 18,
+        "page_footnote": 5,
+        "page_number": 18,
+        "image": 4,
+        "equation": 19,
+        "table": 5,
+        "chart": 3,
+        "ref_text": 61
+      },
+      "checked_elements": 209,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 7,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.916,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.831,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9386,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.9471,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.6633,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9153,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 7,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9571,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 8,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.8478,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.9076,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9963,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.9757,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.9813,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 15,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.9815,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.7861,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.7912,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.7555,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 18,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": false
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 4,
+          "heading": "3 METHOD"
+        },
+        {
+          "page": 7,
+          "heading": "4 EXPERIMENTS"
+        },
+        {
+          "page": 7,
+          "heading": "4.3 MAIN RESULTS"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "VD3lb3XWqa",
+      "status": "missing_pdf_or_parse"
+    },
+    {
+      "paper_id": "YZoGmJrOS9",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 18,
+      "content_list": "data/papers/original/YZoGmJrOS9/mineru/d14c38d5-f9de-4b14-bfa2-24cc32d7f6eb_content_list.json",
+      "content_list_sha256": "34b97d7e486525d8e9fc68fa06ff73d83a61bb0e3db8477f45662e9d609094b5",
+      "element_counts": {
+        "text": 79,
+        "aside_text": 1,
+        "page_footnote": 3,
+        "table": 6,
+        "page_number": 17,
+        "equation": 2,
+        "image": 9,
+        "chart": 24,
+        "ref_text": 37
+      },
+      "checked_elements": 121,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 33,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.9794,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.8585,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9366,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.733,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.6548,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.8235,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.8588,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.5156,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9264,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8381,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 24,
+          "pdf_word_set_coverage": 0.9936,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 10,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.2,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.3333,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.3636,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.4737,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 8,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.5156,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 13,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.2,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.3333,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.3636,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.4737,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "3 Methods"
+        },
+        {
+          "page": 5,
+          "heading": "3.3 Evaluation"
+        },
+        {
+          "page": 7,
+          "heading": "4 Results"
+        },
+        {
+          "page": 15,
+          "heading": "B Complete Experimental Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "ZHMYXfk4b1",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 15,
+      "content_list": "data/papers/original/ZHMYXfk4b1/mineru/86082609-a388-49c5-b970-ea134eaccda2_content_list.json",
+      "content_list_sha256": "cbbdc94bd5b7691c1adc4971772b4d5edaed3a5b2d7e6c8f5af0a4e3430d60b9",
+      "element_counts": {
+        "text": 100,
+        "aside_text": 1,
+        "page_footnote": 7,
+        "equation": 9,
+        "page_number": 14,
+        "image": 1,
+        "table": 10,
+        "chart": 3,
+        "ref_text": 35,
+        "code": 2
+      },
+      "checked_elements": 147,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 4,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.9651,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.996,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.9532,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.7714,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.884,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8912,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 7,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6209,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9548,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.6878,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9164,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.993,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 18,
+          "pdf_word_set_coverage": 0.9102,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 13,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.7479,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.7821,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.0103,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 7,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6209,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.0103,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "3 Method: G-Prompt"
+        },
+        {
+          "page": 6,
+          "heading": "4 Experiment"
+        },
+        {
+          "page": 6,
+          "heading": "4.1 Experiment setup"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "ZJZqO4grws",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 14,
+      "content_list": "data/papers/original/ZJZqO4grws/mineru/331317ed-37cb-4edb-a5b0-d639ef6ce6cc_content_list.json",
+      "content_list_sha256": "73a6d0468c266a2cca33a42376cc2bba5c8f88bbd0cb2901688628cbbbecf457",
+      "element_counts": {
+        "text": 69,
+        "aside_text": 1,
+        "page_number": 14,
+        "code": 2,
+        "image": 1,
+        "equation": 3,
+        "table": 6,
+        "chart": 10,
+        "ref_text": 63
+      },
+      "checked_elements": 139,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 11,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.9603,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.9926,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.8375,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 4,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9213,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9352,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8291,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5055,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9643,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5774,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.9455,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9641,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 19,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9962,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9571,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 7,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5055,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5774,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "3.1 A GENERAL FRAMEWORK"
+        },
+        {
+          "page": 4,
+          "heading": "3.2 INTEGRATING CONML WITH MAINSTREAM META-LEARNING APPROACHES"
+        },
+        {
+          "page": 5,
+          "heading": "4 EXPERIMENTS"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "a648X9AoL4",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 11,
+      "content_list": "data/papers/original/a648X9AoL4/mineru/2a1c3819-5444-43d4-9acb-1418b174a425_content_list.json",
+      "content_list_sha256": "a48f27ab9ef1945c61765c381818ff88451be175a6ece01618eeb5786e9d859e",
+      "element_counts": {
+        "text": 56,
+        "aside_text": 1,
+        "page_footnote": 3,
+        "image": 1,
+        "page_number": 10,
+        "equation": 4,
+        "code": 2,
+        "chart": 1,
+        "ref_text": 36
+      },
+      "checked_elements": 94,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 2,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9206,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.8719,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.7583,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9844,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.956,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8667,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.9167,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 8,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.8726,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.9806,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 10,
+          "block_count": 25,
+          "pdf_word_set_coverage": 0.9767,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9915,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [],
+      "method_headings": [
+        {
+          "page": 4,
+          "heading": "3.1 The Tree-of-Thought Framework"
+        },
+        {
+          "page": 7,
+          "heading": "4 Evaluation"
+        },
+        {
+          "page": 8,
+          "heading": "4.2 Experimental Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "biaOpY5gAo",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 16,
+      "content_list": "data/papers/original/biaOpY5gAo/mineru/4e475e8b-aae6-48da-8d04-dd3fa049700c_content_list.json",
+      "content_list_sha256": "349f7acd9adf7e63922c3631808bdaef89a01d7b8a7a7413797c1f33e14603e6",
+      "element_counts": {
+        "text": 77,
+        "aside_text": 1,
+        "page_footnote": 3,
+        "chart": 13,
+        "equation": 2,
+        "page_number": 15,
+        "code": 1,
+        "table": 9,
+        "ref_text": 51
+      },
+      "checked_elements": 136,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 13,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9526,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9118,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8452,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 4,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.6772,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.7594,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.7962,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.8235,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8956,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 13,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 10,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.9969,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.9963,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 19,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.8964,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.6966,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 15,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 2,
+          "heading": "2 Method"
+        },
+        {
+          "page": 4,
+          "heading": "3 Experiments"
+        },
+        {
+          "page": 5,
+          "heading": "4 Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "cx8lw7WXY4",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 14,
+      "content_list": "data/papers/original/cx8lw7WXY4/mineru/58f19f6e-bf0c-44a7-aa2d-7efc4a77acba_content_list.json",
+      "content_list_sha256": "9947ed9da94453307cc62be3e0c73c498c34ca520a430f2852a215b936eb3496",
+      "element_counts": {
+        "text": 115,
+        "aside_text": 1,
+        "page_footnote": 2,
+        "image": 51,
+        "equation": 15,
+        "table": 1,
+        "ref_text": 64
+      },
+      "checked_elements": 182,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 51,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.8715,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8423,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8174,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.689,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 28,
+          "pdf_word_set_coverage": 0.8566,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.904,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.5886,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.6722,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 31,
+          "pdf_word_set_coverage": 0.8524,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 10,
+          "block_count": 30,
+          "pdf_word_set_coverage": 0.9237,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.9425,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.7778,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 13,
+          "block_count": 53,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 1,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 7,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.5886,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 1,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "3. Method"
+        },
+        {
+          "page": 5,
+          "heading": "4. Experiments"
+        },
+        {
+          "page": 5,
+          "heading": "4.1. Experiment Setup"
+        },
+        {
+          "page": 6,
+          "heading": "4.2. Qualitative Results"
+        },
+        {
+          "page": 7,
+          "heading": "4.3. Quantitative Results"
+        },
+        {
+          "page": 12,
+          "heading": "6. Additional Qualitative Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "h8goI8uPXM",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 10,
+      "content_list": "data/papers/original/h8goI8uPXM/mineru/ecf9eaff-1c33-49ac-a509-54dc9e92f8ef_content_list.json",
+      "content_list_sha256": "b5eeb40e7ce65c60604201fd47d736dc654382717d5a013fe2c28e5863a42d82",
+      "element_counts": {
+        "text": 89,
+        "aside_text": 1,
+        "equation": 12,
+        "page_footnote": 2,
+        "code": 2,
+        "table": 5,
+        "chart": 4,
+        "ref_text": 39
+      },
+      "checked_elements": 139,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 4,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8984,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.8376,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.8577,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.7149,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.8052,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8043,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5154,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.6807,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 29,
+          "pdf_word_set_coverage": 0.9179,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 10,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.932,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5154,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 2,
+          "heading": "3. Methods"
+        },
+        {
+          "page": 5,
+          "heading": "4. Experiments"
+        },
+        {
+          "page": 5,
+          "heading": "4.1. Private Experiments"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "kJHKkRAZ0W",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 15,
+      "content_list": "data/papers/original/kJHKkRAZ0W/mineru/00c96eaf-6ccd-48d6-babc-97d6ab46409d_content_list.json",
+      "content_list_sha256": "8845dfa2870e93c8a87b11848d13529eda5f9fe7549ab3ef77e0ba614110dbd3",
+      "element_counts": {
+        "text": 79,
+        "aside_text": 1,
+        "page_footnote": 1,
+        "page_number": 14,
+        "equation": 9,
+        "image": 5,
+        "code": 2,
+        "table": 4,
+        "chart": 18,
+        "ref_text": 45
+      },
+      "checked_elements": 133,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 23,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9755,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8858,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.6816,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 4,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9858,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.7292,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.8902,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.931,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8675,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8958,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 21,
+          "pdf_word_set_coverage": 0.9898,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 25,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9585,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.3973,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.625,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 13,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.3973,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.625,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 4,
+          "heading": "3 Method: NTKCPL"
+        },
+        {
+          "page": 4,
+          "heading": "3.2 Framework"
+        },
+        {
+          "page": 6,
+          "heading": "4 Experiment Results"
+        },
+        {
+          "page": 7,
+          "heading": "4.1 Main Results"
+        },
+        {
+          "page": 14,
+          "heading": "6.5 Experiment Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "nkfSodI4ow",
+      "status": "missing_pdf_or_parse"
+    },
+    {
+      "paper_id": "qL4nN6Ew7U",
+      "status": "missing_pdf_or_parse"
+    },
+    {
+      "paper_id": "qNYYb4nOKA",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 13,
+      "content_list": "data/papers/original/qNYYb4nOKA/mineru/9c0e5bb2-2a3d-49c7-9a94-030d070bc402_content_list.json",
+      "content_list_sha256": "2fd63bea63e703bea6991400221c9afe07a2421fe391a3b79b08d87915522f00",
+      "element_counts": {
+        "text": 78,
+        "aside_text": 1,
+        "page_footnote": 7,
+        "footer": 1,
+        "page_number": 12,
+        "code": 3,
+        "table": 6,
+        "ref_text": 9,
+        "equation": 1,
+        "image": 5
+      },
+      "checked_elements": 89,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 5,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8845,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.8925,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.861,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9763,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.8924,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8621,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.9098,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.717,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 18,
+          "pdf_word_set_coverage": 0.9031,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9524,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 12,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 13,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.7097,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 7,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 12,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [],
+      "automated_only": true
+    },
+    {
+      "paper_id": "rcch4UsMBi",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 18,
+      "content_list": "data/papers/original/rcch4UsMBi/mineru/d914c106-67d8-44b8-9f3c-7865729a276e_content_list.json",
+      "content_list_sha256": "2e5afa7484e88d70a52c4c8fb3c8c694f46c889999e6b7f9d019b38054d88e83",
+      "element_counts": {
+        "text": 71,
+        "aside_text": 1,
+        "page_footnote": 1,
+        "image": 1,
+        "page_number": 17,
+        "code": 1,
+        "table": 9,
+        "ref_text": 43
+      },
+      "checked_elements": 118,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 1,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9262,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.6126,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.7678,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 14,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9956,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8537,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.9794,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9437,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.9293,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.7483,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9938,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9784,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.9853,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.98,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.993,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 16,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.087,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.2525,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 2,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.6126,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.087,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 2,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.2525,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 5,
+          "heading": "3 Experiments"
+        },
+        {
+          "page": 6,
+          "heading": "3.3 Benchmark Evaluation"
+        },
+        {
+          "page": 8,
+          "heading": "3.5 Instruction Following Evaluation"
+        },
+        {
+          "page": 16,
+          "heading": "A.2 GLAN-Test Results on Different Disciplines"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "sxZlp9ZoHD",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 14,
+      "content_list": "data/papers/original/sxZlp9ZoHD/mineru/3f798a51-67f1-4e37-b06b-a5e15bedea1a_content_list.json",
+      "content_list_sha256": "9693d3b78ea424b69d33c96e503bcf6547f1136906c7a7716f9cd019721485b1",
+      "element_counts": {
+        "chart": 6,
+        "text": 82,
+        "aside_text": 1,
+        "page_footnote": 3,
+        "image": 2,
+        "header": 3,
+        "page_number": 13,
+        "equation": 9,
+        "code": 1,
+        "table": 8,
+        "ref_text": 39
+      },
+      "checked_elements": 136,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 8,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.7761,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 2,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.892,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9096,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8308,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.7584,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9202,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9062,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9277,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8723,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8021,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9906,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9694,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9938,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.6479,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 14,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.6479,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "2.1 Retention"
+        },
+        {
+          "page": 4,
+          "heading": "2.2 Gated Multi-Scale Retention"
+        },
+        {
+          "page": 5,
+          "heading": "2.3 Overall Architecture of Retention Networks"
+        },
+        {
+          "page": 6,
+          "heading": "2.4 Relation to and Differences from Previous Methods"
+        },
+        {
+          "page": 6,
+          "heading": "3 Experiments"
+        },
+        {
+          "page": 14,
+          "heading": "B Grouped Results of Different Context Lengths"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "uNZpvFlsg9",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 26,
+      "content_list": "data/papers/original/uNZpvFlsg9/mineru/5baed298-7cf3-454b-aed8-cf596ce955b8_content_list.json",
+      "content_list_sha256": "1174aef68bba29a48b745fa5b3a15e79e1f2ece312970174634b30e83944b845",
+      "element_counts": {
+        "text": 329,
+        "aside_text": 1,
+        "header": 28,
+        "page_footnote": 1,
+        "page_number": 26,
+        "image": 3,
+        "equation": 19,
+        "table": 5,
+        "chart": 21,
+        "ref_text": 64,
+        "code": 2
+      },
+      "checked_elements": 415,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 24,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9639,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9504,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 18,
+          "pdf_word_set_coverage": 0.7294,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 4,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.8859,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.9728,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8478,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8578,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.878,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8774,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.95,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.9864,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 21,
+          "pdf_word_set_coverage": 0.9833,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.99,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9819,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 23,
+          "pdf_word_set_coverage": 0.9603,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 16,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.957,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 17,
+          "block_count": 25,
+          "pdf_word_set_coverage": 0.92,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 18,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.6755,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 19,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 20,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 21,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6351,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 22,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.68,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 23,
+          "block_count": 51,
+          "pdf_word_set_coverage": 0.8462,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 24,
+          "block_count": 49,
+          "pdf_word_set_coverage": 0.84,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 25,
+          "block_count": 51,
+          "pdf_word_set_coverage": 0.8333,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 26,
+          "block_count": 51,
+          "pdf_word_set_coverage": 0.84,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 19,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 20,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 21,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6351,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 3,
+          "heading": "2 THE PROPOSED APPROACH"
+        },
+        {
+          "page": 5,
+          "heading": "3 EXPERIMENTS"
+        },
+        {
+          "page": 8,
+          "heading": "Automatic Learning of Elimination Thresholds. We observed that weaker LLMs tend to have poorer evaluation abili-"
+        },
+        {
+          "page": 9,
+          "heading": "3.4 OTHER RESULTS"
+        },
+        {
+          "page": 18,
+          "heading": "D SCORING METHODOLOGY"
+        },
+        {
+          "page": 19,
+          "heading": "F COMPLETE EXPERIMENTAL RESULTS"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "uS9RZH6K65",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 22,
+      "content_list": "data/papers/original/uS9RZH6K65/mineru/c69a292c-ca06-4956-8fe2-742586193311_content_list.json",
+      "content_list_sha256": "328930efbbdd03522d967310e78a381dd255836b3fb8c0373378fceb994b8162",
+      "element_counts": {
+        "text": 97,
+        "aside_text": 1,
+        "image": 2,
+        "chart": 8,
+        "page_number": 21,
+        "header": 21,
+        "equation": 34,
+        "code": 1,
+        "table": 4,
+        "ref_text": 62
+      },
+      "checked_elements": 191,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 10,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.9349,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8403,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8744,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.831,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5026,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9048,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 7,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8908,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 8,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5839,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 9,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.7226,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8581,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.3663,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 12,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.9479,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.7176,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.4297,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 21,
+          "pdf_word_set_coverage": 0.6632,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 16,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.5692,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 17,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.7984,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.875,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 19,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9605,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 20,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.8981,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 21,
+          "block_count": 20,
+          "pdf_word_set_coverage": 0.9058,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 22,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9139,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 5,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5026,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.5839,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.3663,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 14,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.4297,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.5692,
+          "contains_table_or_figure": false
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 4,
+          "heading": "3 Method"
+        },
+        {
+          "page": 6,
+          "heading": "3.2 DENOISER: Robust OVAR Framework"
+        },
+        {
+          "page": 7,
+          "heading": "3.3 Optimization for DENOISER Framework"
+        },
+        {
+          "page": 9,
+          "heading": "4 Experiments"
+        },
+        {
+          "page": 10,
+          "heading": "4.2 Comparison with State-of-the-art Methods"
+        },
+        {
+          "page": 12,
+          "heading": "4.4 Qualitative Results"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "uvvVjWP1aj",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 38,
+      "content_list": "data/papers/original/uvvVjWP1aj/mineru/3520454e-ddae-44fc-a9e7-8f5d34af965d_content_list.json",
+      "content_list_sha256": "af578cca2f49a46c0bcbba93d7f66ba159f43d9a0b7944547c5a3848036553ca",
+      "element_counts": {
+        "text": 262,
+        "aside_text": 1,
+        "header": 38,
+        "page_footnote": 3,
+        "page_number": 38,
+        "image": 9,
+        "chart": 20,
+        "table": 11,
+        "ref_text": 86
+      },
+      "checked_elements": 357,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 29,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9129,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.93,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 3,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.92,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 4,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9656,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9345,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8788,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.7893,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9468,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8346,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9738,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 11,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.982,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 23,
+          "pdf_word_set_coverage": 0.98,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 19,
+          "pdf_word_set_coverage": 0.9789,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 22,
+          "pdf_word_set_coverage": 0.9732,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9809,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 16,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.947,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 17,
+          "block_count": 23,
+          "pdf_word_set_coverage": 0.982,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 18,
+          "block_count": 18,
+          "pdf_word_set_coverage": 0.9707,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 19,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9495,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 20,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.9273,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 21,
+          "block_count": 31,
+          "pdf_word_set_coverage": 0.956,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 22,
+          "block_count": 24,
+          "pdf_word_set_coverage": 0.9685,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 23,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8621,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 24,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.5949,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 25,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.56,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 26,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 27,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 28,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.9219,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 29,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6067,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 30,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 31,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 32,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 33,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.78,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 34,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.4897,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 35,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.45,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 36,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 37,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 38,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9615,
+          "contains_table_or_figure": false
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 24,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.5949,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 25,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.56,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 26,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 27,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 29,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6067,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 30,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 31,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 32,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 34,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.4897,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 35,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.45,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 36,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 37,
+          "block_count": 4,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 1,
+          "heading": "AI SANDBAGGING: LANGUAGE MODELS CAN STRATEGICALLY UNDERPERFORM ON EVALUATIONS"
+        },
+        {
+          "page": 3,
+          "heading": "2 DEFINING SANDBAGGING: STRATEGIC UNDERPERFORMANCE ON AN EVALUATION"
+        },
+        {
+          "page": 4,
+          "heading": "Example 1 - Developer subversion of a regulator’s dangerous capability evaluation."
+        },
+        {
+          "page": 4,
+          "heading": "3 METHODS"
+        },
+        {
+          "page": 5,
+          "heading": "4 SELECTIVE UNDERPERFORMANCE ON DANGEROUS CAPABILITY EVALUATIONS"
+        },
+        {
+          "page": 17,
+          "heading": "A.2.2 BAD EVALUATION LEADING TO WRONG EXPECTATIONS"
+        },
+        {
+          "page": 18,
+          "heading": "B.1 SELECTIVE UNDERPERFORMANCE ON DANGEROUS CAPABILITY EVALUATIONS"
+        },
+        {
+          "page": 18,
+          "heading": "B.1.1 ELICITING UNDERPERFORMANCE ON DANGEROUS CAPABILITY EVALUATIONS VIA PROMPTING"
+        },
+        {
+          "page": 23,
+          "heading": "C.1.1 SELECTIVE UNDERPERFORMANCE ON DANGEROUS CAPABILITY EVALUATIONS (4.1)"
+        },
+        {
+          "page": 34,
+          "heading": "J SELECTIVE UNDERPERFORMANCE LLAMA 3 8B RESULTS"
+        },
+        {
+          "page": 35,
+          "heading": "K HIGH SCHOOL CAPABILITY EMULATION EXPERIMENT"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "vYmvgxpgwH",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 22,
+      "content_list": "data/papers/original/vYmvgxpgwH/mineru/e7893bdb-925c-47d5-add4-a1e115fdf1a3_content_list.json",
+      "content_list_sha256": "b2afcbc3bd01dbe26dd80fe27f5e3c70c583b6bd81d92dcceacfc2436052eea2",
+      "element_counts": {
+        "text": 119,
+        "chart": 30,
+        "aside_text": 1,
+        "header": 22,
+        "page_footnote": 2,
+        "page_number": 22,
+        "image": 2,
+        "equation": 19,
+        "table": 4,
+        "ref_text": 56
+      },
+      "checked_elements": 194,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 32,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.6872,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 2,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9379,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9107,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.7018,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 5,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9204,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 6,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9487,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.85,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 8,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.8178,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.5625,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.827,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 18,
+          "pdf_word_set_coverage": 0.9872,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.955,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 17,
+          "pdf_word_set_coverage": 0.9609,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9544,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 3,
+          "pdf_word_set_coverage": 0.8966,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 16,
+          "block_count": 23,
+          "pdf_word_set_coverage": 0.8917,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 17,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8235,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 18,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9192,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 19,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6667,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 20,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8067,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 21,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.6636,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 22,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 9,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.5625,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 22,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 7,
+          "heading": "4 EXPERIMENTS"
+        },
+        {
+          "page": 20,
+          "heading": "D ADDITIONAL EXPERIMENTAL RESULTS"
+        },
+        {
+          "page": 20,
+          "heading": "D.1 MAJORITY VOTING EXPERIMENT RESULTS"
+        },
+        {
+          "page": 20,
+          "heading": "D.2 ADDITIONAL EXPERIMENTS ON LLAMA3 MODELS"
+        }
+      ],
+      "automated_only": true
+    },
+    {
+      "paper_id": "wH36UKML4x",
+      "status": "passed_automated_integrity",
+      "pdf_pages": 28,
+      "content_list": "data/papers/original/wH36UKML4x/mineru/3cfd1a6b-fb44-4d39-82dc-874987fdde0a_content_list.json",
+      "content_list_sha256": "26f7b73a7c5d1ddfc28973ea223deffb195fd07417570912737e79bf7c7c7beb",
+      "element_counts": {
+        "text": 180,
+        "aside_text": 1,
+        "page_footnote": 2,
+        "page_number": 27,
+        "image": 13,
+        "chart": 13,
+        "equation": 34,
+        "table": 12,
+        "ref_text": 41,
+        "code": 4
+      },
+      "checked_elements": 258,
+      "missing_elements_from_markdown": [],
+      "missing_pdf_pages": [],
+      "out_of_range_pages": [],
+      "local_image_links": 26,
+      "missing_local_images": [],
+      "page_diagnostics": [
+        {
+          "page": 1,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9455,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 2,
+          "block_count": 8,
+          "pdf_word_set_coverage": 1.0,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 3,
+          "block_count": 12,
+          "pdf_word_set_coverage": 0.8015,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 4,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9812,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 5,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6256,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 6,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8618,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 7,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9727,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 8,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.8009,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 9,
+          "block_count": 7,
+          "pdf_word_set_coverage": 0.8299,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 10,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.7617,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 11,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.9918,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 12,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9894,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 13,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.9929,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 14,
+          "block_count": 10,
+          "pdf_word_set_coverage": 0.9776,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 15,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5672,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 16,
+          "block_count": 16,
+          "pdf_word_set_coverage": 0.6519,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 17,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8442,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 18,
+          "block_count": 15,
+          "pdf_word_set_coverage": 0.9478,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 19,
+          "block_count": 25,
+          "pdf_word_set_coverage": 0.8571,
+          "contains_table_or_figure": false
+        },
+        {
+          "page": 20,
+          "block_count": 14,
+          "pdf_word_set_coverage": 0.8302,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 21,
+          "block_count": 11,
+          "pdf_word_set_coverage": 0.9286,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 22,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 23,
+          "block_count": 8,
+          "pdf_word_set_coverage": 0.6772,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 24,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.796,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 25,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.7692,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 26,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9603,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 27,
+          "block_count": 13,
+          "pdf_word_set_coverage": 0.9167,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 28,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.1589,
+          "contains_table_or_figure": true
+        }
+      ],
+      "low_pdf_word_coverage_pages": [
+        {
+          "page": 5,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.6256,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 15,
+          "block_count": 9,
+          "pdf_word_set_coverage": 0.5672,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 22,
+          "block_count": 6,
+          "pdf_word_set_coverage": 0.0,
+          "contains_table_or_figure": true
+        },
+        {
+          "page": 28,
+          "block_count": 5,
+          "pdf_word_set_coverage": 0.1589,
+          "contains_table_or_figure": true
+        }
+      ],
+      "method_headings": [
+        {
+          "page": 7,
+          "heading": "4 Experiments"
+        },
+        {
+          "page": 8,
+          "heading": "4.1 Results"
+        },
+        {
+          "page": 21,
+          "heading": "E Experimental Details"
+        },
+        {
+          "page": 21,
+          "heading": "E.1 Complete Results"
+        },
+        {
+          "page": 27,
+          "heading": "F.3 Other Group Inference Methods"
+        }
+      ],
+      "automated_only": true
+    }
+  ]
+}

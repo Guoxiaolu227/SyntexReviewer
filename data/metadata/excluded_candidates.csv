@@ -1,0 +1,4 @@
+﻿paper_id,title,reason,seeded_replacement_ids,state
+mWMJN0vbDF,Towards Faithful Sign Language Translation,No retrievable review-time or title-matched public full-text PDF in this run; OpenReview endpoints were blocked.,sxZlp9ZoHD,excluded_from_final_sample
+XkMCKoHNCD,A test of stochastic parroting in a generalisation task: predicting the characters in TV series,No retrievable review-time or title-matched public full-text PDF in this run; OpenReview endpoints were blocked.,YZoGmJrOS9,excluded_from_final_sample
+SJw4Da8BuR,Transformer Compression via Subspace Projection,"ArXiv candidate 2308.16475 was SP3, a different paper, and was quarantined.",vYmvgxpgwH,excluded_from_final_sample

@@ -1,0 +1,4 @@
+# Local model weights and source-derived/private run artifacts
+resources/
+runs/
+.venv/

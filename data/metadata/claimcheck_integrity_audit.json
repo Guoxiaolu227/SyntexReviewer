@@ -1,0 +1,13 @@
+{
+  "audited_at": "2026-11-27T15:34:46.631258+00:00",
+  "papers": 20,
+  "reviews": 20,
+  "unique_paper_ids": 20,
+  "unique_review_paper_ids": 20,
+  "weakness_spans": 56,
+  "raw_and_normalized_offsets_validated": 56,
+  "dataset_source_sha256": "6fbfa93145910021b9b995437ceedb616be81d20be44ec6fc9a88942bf09dec1",
+  "selection_manifest": "data/metadata/selected_paper_ids.json",
+  "errors": [],
+  "status": "passed"
+}

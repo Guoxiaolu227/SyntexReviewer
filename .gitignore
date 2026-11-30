@@ -15,8 +15,13 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Downloaded papers: check redistribution rights before sharing
+# Downloaded/parsed paper content, MinerU artifacts, and source reviews (keep .gitkeep; do not redistribute)
 /data/papers/**/*.pdf
+/data/papers/original/*
+!/data/papers/original/.gitkeep
+/data/papers/simplified/*
+!/data/papers/simplified/.gitkeep
+/data/reviews/reviews.jsonl
 
 # Editor and OS files
 .vscode/

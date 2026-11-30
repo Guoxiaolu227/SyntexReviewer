@@ -1,0 +1,67 @@
+{
+  "seed": 20261127,
+  "selected_paper_ids": [
+    "URI2aAQiQC",
+    "VD3lb3XWqa",
+    "YZoGmJrOS9",
+    "ZHMYXfk4b1",
+    "ZJZqO4grws",
+    "a648X9AoL4",
+    "biaOpY5gAo",
+    "cx8lw7WXY4",
+    "h8goI8uPXM",
+    "kJHKkRAZ0W",
+    "nkfSodI4ow",
+    "qL4nN6Ew7U",
+    "qNYYb4nOKA",
+    "rcch4UsMBi",
+    "sxZlp9ZoHD",
+    "uNZpvFlsg9",
+    "uS9RZH6K65",
+    "uvvVjWP1aj",
+    "vYmvgxpgwH",
+    "wH36UKML4x"
+  ],
+  "selection_history": {
+    "initial_seeded_draw_size": 20,
+    "replacements": [
+      {
+        "excluded_paper_id": "mWMJN0vbDF",
+        "reason": "No retrievable review-time PDF or title-matched public full-text candidate in this run; OpenReview access blocked."
+      },
+      {
+        "excluded_paper_id": "XkMCKoHNCD",
+        "reason": "No retrievable review-time PDF or title-matched public full-text candidate in this run; OpenReview access blocked."
+      },
+      {
+        "excluded_paper_id": "SJw4Da8BuR",
+        "reason": "ArXiv candidate 2308.16475 was a different paper (SP3) and was quarantined."
+      }
+    ],
+    "reserve_candidates_added": [
+      {
+        "paper_id": "sxZlp9ZoHD",
+        "seeded_reserve_rank": 7,
+        "public_candidate": "arXiv:2307.08621v1",
+        "version_match": "unverified"
+      },
+      {
+        "paper_id": "YZoGmJrOS9",
+        "seeded_reserve_rank": 11,
+        "public_candidate": "arXiv:2411.03945",
+        "version_match": "unverified"
+      },
+      {
+        "paper_id": "vYmvgxpgwH",
+        "seeded_reserve_rank": 13,
+        "public_candidate": "arXiv:2408.00724",
+        "version_match": "unverified"
+      }
+    ],
+    "pending_fulltext_paper_ids": [
+      "VD3lb3XWqa",
+      "nkfSodI4ow",
+      "qL4nN6Ew7U"
+    ]
+  }
+}

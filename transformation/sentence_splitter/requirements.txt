@@ -1,0 +1,7 @@
+stanza==1.15.1
+markdown-it-py==4.0.0
+openai>=2.0,<3
+requests>=2.32,<3
+beautifulsoup4>=4.13,<5
+pytest>=8,<10
+# Install a CPU torch wheel separately; see README.md. Freeze the resolved environment per run.

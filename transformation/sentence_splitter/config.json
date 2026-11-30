@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "base_url": "https://api.deepseek.com",
+  "key_env": "DS_COURSE_KEY",
+  "splitter_model": "deepseek-v4-pro",
+  "verifier_model": "deepseek-flash",
+  "temperature": 0,
+  "max_tokens": 2048,
+  "timeout_seconds": 60,
+  "max_retries": 1,
+  "seed": 20261127,
+  "budget_cny": 5.0,
+  "context_chars": 6000,
+  "long_sentence_words": 35,
+  "max_sentence_chars": 2000,
+  "prices_cny_per_million": {
+    "deepseek-v4-pro": {"input_hit": 0.30, "input_miss": 9.0, "output": 27.0},
+    "deepseek-flash": {"input_hit": 0.04, "input_miss": 2.0, "output": 8.0}
+  },
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+  "price_checked_date": "2026-11-27",
+  "price_policy": "peak_upper_bound; report a range from half-price to peak; not an actual debit"
+}
