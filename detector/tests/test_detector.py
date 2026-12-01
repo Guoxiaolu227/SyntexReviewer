@@ -643,3 +643,64 @@ def test_batch_failure_is_isolated_kept_and_retryable(tmp_path):
     state3 = run_batch("qwen", "t", subset="day8_pilot_3", config_path="config.json", project_root=root, client=fixed,
                        retry_failed=True, progress=lambda s: None)
     assert fixed.labels == ["stage1", "stage2", "stage3"] * 2 and state3["totals"]["failed"] == 0
+    # P1 #8: the failed attempts (result + stage files) are archived and recorded before being overwritten
+    retried = [r for r in state3["runs"] if r["detector"] == "D2"]
+    assert len(retried) == 2 and state3["totals"]["total_retried_runs"] == 2
+    for r in retried:
+        assert r["retry_count"] == 1 and r["retry_history"][0]["failed_stage"] == "stage1"
+        archive = Path(r["retry_history"][0]["archived_dir"])
+        assert (archive / "d2_result.json").exists() and (archive / "stage1_extract.json").exists()
+        assert json.loads((archive / "d2_result.json").read_text(encoding="utf-8"))["failed_stage"] == "stage1"
+    assert all(r["retry_count"] == 0 for r in state3["runs"] if r["detector"] == "D1")
+    # a third resume (no retry flag) keeps the history intact
+    state4 = run_batch("qwen", "t", subset="day8_pilot_3", config_path="config.json", project_root=root,
+                       client=RoutingClient(), progress=lambda s: None)
+    assert [r["retry_count"] for r in state4["runs"] if r["detector"] == "D2"] == [1, 1]
+
+
+# ---------------------------------------------------------------- recorded deterministic recoveries (main-v1)
+def test_parse_split_top_level_json_both_patterns():
+    stray_brace = '{"claims":[{"a":1}]},"methodology_and_evaluation_summary":{"core_method_components":["m"]}}'
+    payload, mode = parse_json_content(stray_brace)
+    assert mode == "repaired_split_top_level_json"
+    assert payload == {"claims": [{"a": 1}], "methodology_and_evaluation_summary": {"core_method_components": ["m"]}}
+    second_object = '{"claims":[{"a":1}]}\n{"methodology_and_evaluation_summary":{"core_method_components":[]}}'
+    payload2, mode2 = parse_json_content(second_object)
+    assert mode2 == "repaired_split_top_level_json" and set(payload2) == {"claims", "methodology_and_evaluation_summary"}
+
+
+def test_parse_split_top_level_json_does_not_over_repair():
+    assert parse_json_content('{"claims":[]}\n{"claims":[1]}') == (None, "parse_failed")  # overlapping keys
+    assert parse_json_content('{"claims":[]} trailing text') == (None, "parse_failed")
+    assert parse_json_content('{"claims":[{"a":"unescaped "quote" here"}]}') == (None, "parse_failed")
+    assert parse_json_content('{"claims":[]},"x":') == (None, "parse_failed")
+    assert parse_json_content('{"a":1}') == ({"a": 1}, "strict_json")  # valid JSON is never touched
+
+
+def test_stage1_missing_summary_is_non_fatal_warning_only():
+    audit = validate_stage1_payload({"claims": [claim()]})
+    assert audit["schema_valid"] and not audit["strict_schema_valid"] and len(audit["warnings"]) == 1
+    assert validate_stage1_payload(stage1_payload())["strict_schema_valid"]
+    assert not validate_stage1_payload({"claims": []})["schema_valid"]  # empty claims stays fatal
+    assert not validate_stage1_payload({"claims": [claim()], "methodology_and_evaluation_summary": "none"})["schema_valid"]
+    assert not validate_stage1_payload({"claims": [claim(claim_type="bogus")]})["schema_valid"]  # content errors stay fatal
+
+
+def test_d1_and_stage2_validation_unchanged_by_stage1_leniency():
+    item = weakness()
+    del item["severity"]
+    assert not validate_weaknesses_payload({"weaknesses": [item]})["schema_valid"]
+    assert not validate_stage2_payload({"weaknesses": [weakness(category="methodological_flaw")]})["schema_valid"]
+
+
+def test_run_d2_recovers_split_json_and_records_it(tmp_path):
+    root = make_d2_project(tmp_path)
+    client = FakeClient([{"content": '{"claims": ' + json.dumps(stage1_payload()["claims"]) + '},"methodology_and_evaluation_summary":'
+                          + json.dumps(stage1_payload()["methodology_and_evaluation_summary"]) + "}"},
+                         j({"weaknesses": [weakness("W1", evidence_quote="Alpha beta gamma.")]}),
+                         j({"verifications": [verification("W1", "keep")],
+                            "weaknesses": [weakness("W1", source_candidate_id="W1", evidence_quote="Alpha beta gamma.")]})])
+    result = run_d2("P1", "original", "qwen", "t", config_path="config.json", project_root=root, client=client)
+    assert result["error"] is None and len(client.calls) == 3
+    s1 = json.loads((root / "outputs/original/t/qwen/P1/stage1_extract.json").read_text(encoding="utf-8"))
+    assert s1["parse_mode"] == "repaired_split_top_level_json" and s1["schema_audit"]["strict_schema_valid"]

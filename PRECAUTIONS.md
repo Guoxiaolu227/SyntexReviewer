@@ -21,7 +21,7 @@
    - **依据：** Day 4 `day4-2026-11-28-v2` 中已通过自动检查与 `deepseek-flash` 核验的 `URI2aAQiQC/run/changes.diff` 仍出现真实漏网瑕疵（如第 112 行数量语义破损 `"we use two Pytorch-based frameworks: SnnTorch (...). We also use SpikingJelly (...)."`，第 85/94/103/112 行密集的 `"For..."` / `"But..."` / `"So..."` 句首短句，以及第 31 行机械重复）。放行这类文本会把“句法复杂度效应”污染成“LLM 惩罚糟糕流畅度”。
 
 3. **改写模型与审稿检测模型避免单一全同源（至少抽样交叉验证异源模型）**  
-   - **要求：** 现有可用模型为 `DeepSeek4.1flash`、`Qwen3.8flash`、`GLM5.3flash`；若拆句/分词改写采用 DeepSeek，部署 Detector 时须保留异源的 `Qwen3.8flash` 对照，Judge 评估须保留异源的 `GLM5.3flash` 对照，避免全链路仅用单一 DeepSeek 家族导致同源偏差。  
+   - **要求：** 拆句/分词改写用 `DeepSeek4.1flash`，Detector 保留异源 `Qwen3.8flash` 对照；Judge 彻底排除 DeepSeek 家族：语义匹配（含去重、Recovery 与盲化双向 CWC）用 `ZHIPU/GLM-5.3-Flash`，有效性/证据支持辅助判断用 `ZHIPU/GLM-5.3`（因网关强制思考，统一使用最低档位 `reasoning_effort="low"`），实现改写、检测、裁判三阶段家族隔离，并避免弱裁判评强系统。  
    - **依据：** *Self-Preference Bias in LLM-as-a-Judge*（Wataoka et al.）证实 LLM 对较低困惑度（更贴近自身分布）的文本存在系统性偏好；若用同源模型审改写后的文本，无法剥离模型自偏好红利。
 
 4. **核心判断锚定实质性 Weakness Discovery（查全 / 有效性 / 误报 / CWC），不用打分或宏观点评替代**  

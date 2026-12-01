@@ -1,6 +1,7 @@
-"""Resumable, randomized-order batch runner for the 2x2 design (O/S x D1/D2) over a paper subset."""
+﻿"""Resumable, randomized-order batch runner for the 2x2 design (O/S x D1/D2) over a paper subset."""
 from __future__ import annotations
 
+import shutil
 import sys
 from pathlib import Path
 
@@ -65,6 +66,7 @@ def _totals(runs):
             "total_completion_tokens": sum(r.get("completion_tokens") or 0 for r in runs),
             "total_cost_cny": sum(c for c in costs if c is not None),
             "runs_with_unknown_cost": sum(c is None for c in costs),
+            "total_retried_runs": sum(1 for r in runs if r.get("retry_count")),
             "total_seconds": sum(r.get("seconds") or 0 for r in runs)}
 
 
@@ -107,8 +109,11 @@ def run_batch(provider_name, run_tag, subset=None, papers=None, config_path="det
              "prompt_sha256": {"d1": load_prompt_template(root / cfg["d1_prompt_path"])[2],
                                **{k: load_prompt_template(root / v)[2] for k, v in d2_paths.items()}},
              "started_at": utc_now(), "updated_at": None, "completed_at": None, "runs": [], "totals": None}
-    if manifest_out.exists():  # keep original start time when resuming
-        state["started_at"] = load_json(manifest_out).get("started_at", state["started_at"])
+    prior_history = {}
+    if manifest_out.exists():  # keep original start time and retry history when resuming
+        previous = load_json(manifest_out)
+        state["started_at"] = previous.get("started_at", state["started_at"])
+        prior_history = {(r["paper_id"], r["condition"]): r.get("retry_history", []) for r in previous.get("runs", [])}
 
     def save(done=False):
         state["updated_at"] = utc_now()
@@ -122,15 +127,27 @@ def run_batch(provider_name, run_tag, subset=None, papers=None, config_path="det
             variant, detector, filename = CONDITION_MAP[cond]
             result_path = root / "outputs" / variant / run_tag / provider_name / pid / filename
             result, reused = None, False
+            history = list(prior_history.get((pid, cond), []))
             if result_path.exists():
                 existing = load_json(result_path)
                 if _run_ok(existing) or not retry_failed:
                     result, reused = existing, True
+                else:  # P1 #8: archive the failed attempt (result + stage files) before it is overwritten
+                    archive = result_path.parent / "failed_attempts" / f"{detector.lower()}_attempt_{len(history) + 1}"
+                    archive.mkdir(parents=True, exist_ok=True)
+                    for name in (filename, "stage1_extract.json", "stage2_propose.json", "stage3_verify.json"):
+                        if (result_path.parent / name).exists():
+                            shutil.copy2(result_path.parent / name, archive / name)
+                    old = summarize_run(pid, cond, result_path, existing, False)
+                    history.append({"error": old["error"], "failed_stage": old["failed_stage"],
+                                    "schema_valid": old["schema_valid"], "cost_cny": old.get("cost_cny"),
+                                    "archived_dir": str(archive), "archived_at": utc_now()})
             if result is None:
                 fn = run_d1 if detector == "D1" else run_d2
                 result = fn(pid, variant, provider_name, run_tag, config_path=config_path, project_root=project_root,
                             budget_cny=budget, client=client, ledger_dir=ledger_dir)
             row = summarize_run(pid, cond, result_path, result, reused)
+            row["retry_count"], row["retry_history"] = len(history), history
             state["runs"] = [r for r in state["runs"] if not (r["paper_id"] == pid and r["condition"] == cond)] + [row]
             save()
             rate = row["quote_exact_rate"]

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "seed": 20261127,
+  "run_tag": "main-v1",
+  "budget_cny": 100.0,
+  "manifest_path": "data/metadata/paired_corpus_manifest.json",
+  "reviews_path": "data/reviews/reviews.jsonl",
+  "detector_providers": ["deepseek", "qwen"],
+  "validity_chunk_size": 8,
+  "prompts": {
+    "dedup": "prompts/evaluation/dedup_v1.txt",
+    "recovery": "prompts/evaluation/match_recovery_v1.txt",
+    "cwc": "prompts/evaluation/match_cwc_v1.txt",
+    "validity": "prompts/evaluation/validity_evidence_v1.1.txt"
+  },
+  "judges": {
+    "matching": {
+      "name": "glm_flash",
+      "provider": "zhipu_gateway",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "key_env": "QWEN_API_KEY",
+      "model": "ZHIPU/GLM-5.3-Flash",
+      "temperature": 0,
+      "reasoning_effort": "low",
+      "thinking_policy_note": "Gateway rejects disabling thinking (HTTP 400 code 1210); pinned to minimum reasoning_effort=low",
+      "max_tokens": 8192,
+      "timeout_seconds": 180,
+      "max_retries": 2,
+      "response_format": {"type": "json_object"},
+      "prices_cny_per_million": {"input_hit": 0.5, "input_miss": 1.0, "output": 4.0},
+      "price_policy": "conservative_placeholder_estimate_not_actual_debit"
+    },
+    "validity": {
+      "name": "glm_prime",
+      "provider": "zhipu_gateway",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "key_env": "QWEN_API_KEY",
+      "model": "ZHIPU/GLM-5.3",
+      "temperature": 0,
+      "reasoning_effort": "low",
+      "thinking_policy_note": "Gateway rejects disabling thinking (HTTP 400 code 1210); pinned to minimum reasoning_effort=low",
+      "max_tokens": 16384,
+      "timeout_seconds": 240,
+      "max_retries": 2,
+      "response_format": {"type": "json_object"},
+      "prices_cny_per_million": {"input_hit": 2.5, "input_miss": 5.0, "output": 20.0},
+      "price_policy": "conservative_placeholder_estimate_not_actual_debit"
+    }
+  }
+}

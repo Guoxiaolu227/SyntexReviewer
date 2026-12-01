@@ -52,6 +52,8 @@ def audit_provider(run_tag, provider):
                 stage_audits.append({"paper_id": run["paper_id"], "condition": run["condition"], "stage": name,
                                      "finish_reason": sd.get("finish_reason"), "error": sd.get("error"),
                                      "schema_valid": (sd.get("schema_audit") or {}).get("schema_valid"),
+                                     "warnings": (sd.get("schema_audit") or {}).get("warnings"),
+                                     "parse_mode": sd.get("parse_mode"),
                                      "skipped_reason": sd.get("skipped_reason")})
         qa = result.get("quote_audit") or {}
         rows.append({**run, "category_counts": (result.get("schema_audit") or {}).get("category_counts"),
@@ -63,6 +65,22 @@ def audit_provider(run_tag, provider):
     length_hits = [s for s in stage_audits if (s["finish_reason"] or "") == "length"] + \
                   [r for r in rows if r.get("finish_reason") == "length"]
     verdict_totals = {}
+    parse_modes, stage1_warning_runs = {}, 0
+    for sa in stage_audits:
+        parse_modes[sa["parse_mode"]] = parse_modes.get(sa["parse_mode"], 0) + 1
+        if sa["stage"] == "stage1_extract.json" and sa.get("warnings"):
+            stage1_warning_runs += 1
+    retried = [{"paper_id": r["paper_id"], "condition": r["condition"], "retry_count": r.get("retry_count"),
+                "attempt_1_failures": [{"error": h.get("error"), "failed_stage": h.get("failed_stage")}
+                                       for h in r.get("retry_history", [])], "final_status": r["status"]}
+               for r in rows if r.get("retry_count")]
+    complete = {"D1": 0, "D2": 0, "all_4": 0}
+    for pid, conds in by_paper.items():
+        d1 = all(conds.get(c, {}).get("status") == "ok" for c in ("O-D1", "S-D1"))
+        d2 = all(conds.get(c, {}).get("status") == "ok" for c in ("O-D2", "S-D2"))
+        complete["D1"] += d1
+        complete["D2"] += d2
+        complete["all_4"] += d1 and d2
     for r in rows:
         for k, v in (r.get("verdicts") or {}).items():
             verdict_totals[k] = verdict_totals.get(k, 0) + v
@@ -81,7 +99,9 @@ def audit_provider(run_tag, provider):
             "prompt_sha256": manifest["prompt_sha256"], "config_sha256": manifest["config_sha256"],
             "n_papers": len(manifest["paper_ids"]), "failures": failures, "length_truncations": len(length_hits),
             "by_paper": by_paper, "deltas": deltas, "style_hits": style_hits, "stage_audits": stage_audits,
-            "verdict_totals": verdict_totals, "condition_orders": manifest["condition_orders"]}
+            "verdict_totals": verdict_totals, "condition_orders": manifest["condition_orders"],
+            "parse_modes_by_stage_file": parse_modes, "stage1_runs_with_summary_warning": stage1_warning_runs,
+            "retried_runs": retried, "complete_pairs": complete}
 
 
 def projection(audits):
@@ -117,7 +137,17 @@ def render_md(run_tag, audits, proj):
               f"tokens in/out {t['total_prompt_tokens']}/{t['total_completion_tokens']}; "
               f"est. cost CNY {t['total_cost_cny']:.4f}; total time {t['total_seconds']:.0f}s",
               f"- `finish_reason=length` truncations: {a['length_truncations']}",
-              f"- Stage 3 verdict totals (all D2 runs): {a['verdict_totals'] or 'n/a'}", ""]
+              f"- Stage 3 verdict totals (all D2 runs): {a['verdict_totals'] or 'n/a'}",
+              f"- retried runs (single `--retry-failed` pass, attempt-1 files archived): {len(a['retried_runs'])}; "
+              f"complete O/S pairs: D1 {a['complete_pairs']['D1']}/{a['n_papers']}, D2 {a['complete_pairs']['D2']}/{a['n_papers']}, "
+              f"all four conditions {a['complete_pairs']['all_4']}/{a['n_papers']}",
+              f"- recorded parse modes over D2 stage files: {a['parse_modes_by_stage_file']}; "
+              f"Stage 1 runs with non-fatal missing-summary warning: {a['stage1_runs_with_summary_warning']}", ""]
+        if a["retried_runs"]:
+            L += ["### Runs that needed a retry", "", "| paper | condition | attempt-1 failure | final status |", "| --- | --- | --- | --- |"]
+            for r in a["retried_runs"]:
+                L.append(f"| {r['paper_id']} | {r['condition']} | {r['attempt_1_failures']} | {r['final_status']} |")
+            L.append("")
         if a["failures"]:
             L += ["### Failed runs (kept, not hidden)", "", "| paper | condition | error | failed stage | note |", "| --- | --- | --- | --- | --- |"]
             for r in a["failures"]:

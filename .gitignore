@@ -30,6 +30,7 @@ htmlcov/
 /outputs/simplified/*
 !/outputs/simplified/.gitkeep
 /outputs/batches/
+/outputs/evaluation/
 
 # Editor and OS files
 .vscode/

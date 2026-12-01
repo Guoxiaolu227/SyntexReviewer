@@ -1,4 +1,4 @@
-"""Shared D1/D2 output schema, parsing and evidence-quote audit."""
+﻿"""Shared D1/D2 output schema, parsing and evidence-quote audit."""
 from __future__ import annotations
 
 import json
@@ -14,8 +14,32 @@ REQUIRED_WEAKNESS_FIELDS = ("weakness_id", "title", "category", "severity", "tar
 _FENCE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.S | re.I)
 
 
+def _repair_split_top_level(text):
+    """Deterministic repair for one recorded failure pattern: the model closes the top-level object early and then
+    emits the remaining keys as a second object (or after a stray closing brace). Returns the merged dict or None.
+    No content is invented or altered; overlapping keys or any other malformation is not repaired."""
+    stripped = text.strip()
+    try:
+        first, end = json.JSONDecoder().raw_decode(stripped)
+    except ValueError:
+        return None
+    rest = stripped[end:].lstrip()
+    if not isinstance(first, dict) or not rest:
+        return None
+    candidate = "{" + rest[1:] if rest.startswith(",") else rest if rest.startswith("{") else None
+    if candidate is None:
+        return None
+    try:
+        second = json.loads(candidate)
+    except ValueError:
+        return None
+    if not isinstance(second, dict) or not set(first).isdisjoint(second):
+        return None
+    return {**first, **second}
+
+
 def parse_json_content(raw_content):
-    """Return (payload, parse_mode). Strict JSON first; recover a fenced block only as a recorded fallback."""
+    """Return (payload, parse_mode). Strict JSON first; then two recorded, deterministic recoveries."""
     if raw_content is None or not str(raw_content).strip():
         return None, "parse_failed"
     try:
@@ -28,6 +52,9 @@ def parse_json_content(raw_content):
             return json.loads(match.group(1)), "fenced_json_recovered"
         except (ValueError, TypeError):
             pass
+    repaired = _repair_split_top_level(raw_content)
+    if repaired is not None:
+        return repaired, "repaired_split_top_level_json"
     return None, "parse_failed"
 
 
@@ -114,7 +141,7 @@ def _nonempty_str(value):
 
 
 def validate_stage1_payload(payload):
-    errors, claims, type_counts = [], [], {}
+    errors, warnings, claims, type_counts = [], [], [], {}
     if not isinstance(payload, dict):
         errors.append("top-level payload is not an object")
     else:
@@ -123,13 +150,18 @@ def validate_stage1_payload(payload):
         else:
             claims = payload["claims"]
         summary = payload.get("methodology_and_evaluation_summary")
-        if not isinstance(summary, dict):
-            errors.append("missing 'methodology_and_evaluation_summary' object")
+        if summary is None:
+            # Recorded, non-fatal: `claims` is the Stage 2 input; the summary is auxiliary and unused downstream.
+            warnings.append("missing 'methodology_and_evaluation_summary' object (non-fatal; claims valid)")
+        elif not isinstance(summary, dict):
+            errors.append("'methodology_and_evaluation_summary' is not an object")
         else:
             for key in STAGE1_SUMMARY_LISTS:
                 value = summary.get(key)
                 if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
                     errors.append(f"summary.{key} must be a list of strings")
+    if isinstance(payload, dict) and isinstance(payload.get("claims"), list) and not claims:
+        errors.append("empty 'claims' list")
     seen = set()
     for index, claim in enumerate(claims):
         label = f"claim[{index}]"
@@ -148,7 +180,8 @@ def validate_stage1_payload(payload):
             if cid in seen:
                 errors.append(f"{label}: duplicate claim_id {cid!r}")
             seen.add(cid)
-    return {"schema_valid": not errors, "errors": errors, "claim_count": len(claims), "claim_type_counts": type_counts}
+    return {"schema_valid": not errors, "strict_schema_valid": not errors and not warnings, "errors": errors,
+            "warnings": warnings, "claim_count": len(claims), "claim_type_counts": type_counts}
 
 
 def validate_stage2_payload(payload):
